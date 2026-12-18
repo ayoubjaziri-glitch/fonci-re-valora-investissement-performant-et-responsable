@@ -6,7 +6,7 @@ export async function generateBlogArticle(params) {
     throw new Error('Sujet manquant');
   }
 
-  const prompt = `Tu es un expert en immobilier d'investissement, fiscalité et rénovation énergétique en France. Tu rédiges pour le blog de "La Foncière Valora", une foncière résidentielle premium basée à Vichy, dédiée à l'acquisition, réhabilitation et valorisation d'immeubles avec fort potentiel de création de valeur.
+  const prompt = `Tu es un expert en immobilier d'investissement, fiscalité et rénovation énergétique en France. Tu rédiges pour le blog de "La Foncière AGR", une foncière résidentielle premium basée à Vichy, dédiée à l'acquisition, réhabilitation et valorisation d'immeubles avec fort potentiel de création de valeur.
 
 MISSION : Rédige un article de blog complet et long (3000-5000 MOTS), optimisé SEO, en français, sur le sujet suivant :
 
@@ -22,7 +22,7 @@ RÈGLES STRICTES :
 - 3000-5000 mots de paragraphes denses et bien développés
 - Ton: professionnel, pédagogique, écrit par un humain expert
 - Inclure des exemples concrets et chiffrés intégrés naturellement dans le texte
-- Mentionner la Foncière Valora naturellement 2-3 fois
+- Mentionner la Foncière AGR naturellement 2-3 fois
 - L'extrait (résumé) doit faire 2-3 phrases accrocheuses pour le SEO
 - Calculer le temps de lecture approximatif (environ 1 mot = 0.006 min)
 - Choisir une URL Unsplash en rapport avec l'immobilier ou la rénovation
@@ -34,7 +34,7 @@ Réponds UNIQUEMENT avec un JSON valide (pas de markdown autour) :
   "extrait": "...",
   "contenu": "...(Markdown, 3000-5000 mots)...",
   "categorie": "${categorie}",
-  "auteur": "La Foncière Valora",
+  "auteur": "La Foncière AGR",
   "image_url": "https://images.unsplash.com/photo-...",
   "temps_lecture": "X min",
   "date_publication": "${new Date().toISOString().split('T')[0]}"

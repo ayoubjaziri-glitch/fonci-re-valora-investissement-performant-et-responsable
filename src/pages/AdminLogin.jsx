@@ -34,7 +34,7 @@ export default function AdminLogin() {
     <div className="min-h-screen bg-gradient-to-br from-[#1A3A52] to-[#2A4A6F] flex items-center justify-center p-4">
       <div className="bg-white rounded-3xl shadow-2xl p-8 w-full max-w-md">
         <div className="text-center mb-8">
-          <h1 className="text-3xl font-serif text-[#1A3A52] mb-2">La Foncière Valora</h1>
+          <h1 className="text-3xl font-serif text-[#1A3A52] mb-2">La Foncière AGR</h1>
           <p className="text-slate-600">Espace administrateur</p>
         </div>
 

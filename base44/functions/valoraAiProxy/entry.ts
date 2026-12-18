@@ -27,7 +27,7 @@ Deno.serve(async (req) => {
         const memoryText = notes.map(n =>
           `### ${n.titre} [${n.categorie}]\n${n.contenu}`
         ).join('\n\n---\n\n');
-        metadataWithMemory.system_context = `## 🧠 MÉMOIRE PERSONNALISÉE — CONTEXTE PROPRE À VALORA\n\nCes informations t'ont été transmises par l'équipe de La Foncière Valora. Tu les connais parfaitement et tu t'y réfères naturellement.\n\n${memoryText}`;
+        metadataWithMemory.system_context = `## 🧠 MÉMOIRE PERSONNALISÉE — CONTEXTE PROPRE À VALORA\n\nCes informations t'ont été transmises par l'équipe de La Foncière AGR. Tu les connais parfaitement et tu t'y réfères naturellement.\n\n${memoryText}`;
       }
       const conv = await agentSdk.createConversation({
         agent_name: 'valora_ai',

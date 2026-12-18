@@ -13,7 +13,7 @@ import { Button } from "@/components/ui/button";
 import { useQuery } from "@tanstack/react-query";
 import { db } from '@/lib/supabaseClient';
 
-const LOGO_URL = 'https://base44.app/api/apps/699460f1b03f6285dc8513a7/files/mp/public/699460f1b03f6285dc8513a7/eb47cc5e5_cropped.jpg';
+const LOGO_URL = 'https://base44.app/api/apps/699460f1b03f6285dc8513a7/files/mp/public/699460f1b03f6285dc8513a7/8647744d4af7423da975d02e9e71b8bf_logo-fonciere-agr.png';
 
 function LogoImage() {
   const { data: images = [] } = useQuery({
@@ -28,7 +28,7 @@ function LogoImage() {
   return (
     <img
       src={logoUrl}
-      alt="La Foncière Valora"
+      alt="La Foncière AGR"
       className="h-14 w-auto border-0" />);
 
 }
@@ -149,7 +149,7 @@ export default function Layout({ children, currentPageName }) {
             {/* Brand */}
             <div className="md:col-span-2">
               <div className="mb-6">
-                <p className="text-2xl font-serif text-white tracking-wide">La Foncière VALORA</p>
+                <p className="text-2xl font-serif text-white tracking-wide">Foncière AGR</p>
                 
               </div>
               <p className="text-white/60 mb-6 max-w-sm">Foncière résidentielle dédiée à l'acquisition, à la réhabilitation  et à la valorisation d'immeubles présentant un potentiel de création de valeur au sein de marchés résidentiels dynamique
@@ -229,7 +229,7 @@ export default function Layout({ children, currentPageName }) {
 
           <div className="border-t border-white/10 mt-12 pt-8">
             <div className="flex flex-col md:flex-row justify-between items-center gap-4 mb-4">
-              <p className="text-white/40 text-sm">© 2026  Foncière Valora. Tous droits réservés.
+              <p className="text-white/40 text-sm">© 2026  Foncière AGR. Tous droits réservés.
 
               </p>
               <div className="flex flex-wrap justify-center gap-4">

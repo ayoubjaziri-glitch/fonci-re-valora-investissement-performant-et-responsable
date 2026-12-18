@@ -243,7 +243,7 @@ export default function Realisations() {
       <section className="bg-[#C9A961] py-8">
         <div className="max-w-4xl mx-auto px-6 lg:px-8 text-center">
           <h2 className="text-slate-900 mb-4 text-2xl font-serif md:text-3xl">
-            {get('realisations_cta_titre', 'Investir aux côtés de La Foncière Valora')}
+            {get('realisations_cta_titre', 'Investir aux côtés de La Foncière AGR')}
           </h2>
           <p className="mb-8 text-slate-800">
             {get('realisations_cta_description', 'Accédez à une exposition immobilière structurée et à un pilotage professionnel.')}

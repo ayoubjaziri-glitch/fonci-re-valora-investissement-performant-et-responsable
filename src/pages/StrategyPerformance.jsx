@@ -79,7 +79,7 @@ export default function StrategyPerformance() {
 
   },
   {
-    title: "La Foncière Valora",
+    title: "La Foncière AGR",
     highlight: true,
     items: [
     { label: "Frais d'entrée", value: "0 €", positive: true },
@@ -178,7 +178,7 @@ export default function StrategyPerformance() {
                 </div>
                 <div>
                   <p className="text-sm text-[#C9A961]">Notre approche</p>
-                  <h3 className="text-2xl font-serif text-white">La Foncière Valora</h3>
+                  <h3 className="text-2xl font-serif text-white">La Foncière AGR</h3>
                 </div>
               </div>
               <div className="space-y-4">

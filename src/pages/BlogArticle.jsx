@@ -66,7 +66,7 @@ export default function BlogArticle() {
     slug: a.slug,
     excerpt: a.extrait,
     category: a.categorie,
-    author: a.auteur || 'La Foncière Valora',
+    author: a.auteur || 'La Foncière AGR',
     date: a.date_publication ? new Date(a.date_publication).toLocaleDateString('fr-FR', { year: 'numeric', month: 'long', day: 'numeric' }) : '',
     readTime: a.temps_lecture || '5 min',
     image: a.image_url || 'https://images.unsplash.com/photo-1486325212027-8081e485255e?w=800&q=80',
@@ -76,65 +76,65 @@ export default function BlogArticle() {
   const staticArticles = [
     {
       id: 20,
-      title: "Investissement Immobilier 2026 : Le Guide Stratégique de la Foncière Valora",
+      title: "Investissement Immobilier 2026 : Le Guide Stratégique de la Foncière AGR",
       slug: "investissement-immobilier-2026-guide-strategique-fonciere-valora",
-      excerpt: "Rendement résilient, valeur verte, effet de levier... La Foncière Valora décrypte les leviers clés pour transformer les mutations du marché 2026 en opportunités de croissance durable.",
+      excerpt: "Rendement résilient, valeur verte, effet de levier... La Foncière AGR décrypte les leviers clés pour transformer les mutations du marché 2026 en opportunités de croissance durable.",
       category: "Investissement",
-      author: "La Foncière Valora",
+      author: "La Foncière AGR",
       date: "17 Mars 2026",
       readTime: "8 min",
       image: "https://images.unsplash.com/photo-1486325212027-8081e485255e?w=800&q=80",
       content: `
-# Investissement Immobilier 2026 : Le Guide Stratégique de la Foncière Valora pour valoriser votre capital
+# Investissement Immobilier 2026 : Le Guide Stratégique de la Foncière AGR pour valoriser votre capital
 
-Rendement résilient, création de « valeur verte », effet de levier financier… En 2026, les fondamentaux de la pierre restent les piliers de toute stratégie patrimoniale solide. Cependant, dans un marché de plus en plus technique, la réussite d'un placement ne dépend plus seulement de l'emplacement, mais de la maîtrise de l'ingénierie technique et fiscale. La Foncière Valora décrypte pour vous les leviers à actionner pour transformer les mutations du marché en opportunités de croissance durable.
+Rendement résilient, création de « valeur verte », effet de levier financier… En 2026, les fondamentaux de la pierre restent les piliers de toute stratégie patrimoniale solide. Cependant, dans un marché de plus en plus technique, la réussite d'un placement ne dépend plus seulement de l'emplacement, mais de la maîtrise de l'ingénierie technique et fiscale. La Foncière AGR décrypte pour vous les leviers à actionner pour transformer les mutations du marché en opportunités de croissance durable.
 
-## 1. Conjoncture 2026 : Pourquoi est-ce le moment d'investir avec la Foncière Valora ?
+## 1. Conjoncture 2026 : Pourquoi est-ce le moment d'investir avec la Foncière AGR ?
 
-L'année 2026 offre une fenêtre de tir exceptionnelle. Plusieurs indicateurs, analysés par la Foncière Valora, sont au vert :
+L'année 2026 offre une fenêtre de tir exceptionnelle. Plusieurs indicateurs, analysés par la Foncière AGR, sont au vert :
 
 - **Capacité d'apport :** Les Français disposent d'un taux d'épargne élevé de 18,2 %, constituant un levier d'apport personnel stratégique pour solliciter le crédit.
 - **Stabilisation des taux :** Après les sommets des années précédentes, les taux de crédit se sont stabilisés entre 3,11 % et 3,38 % selon les durées, redonnant de l'oxygène à l'effet de levier.
-- **Correction des prix :** Le rééquilibrage des prix de l'ancien permet à la Foncière Valora de sécuriser des acquisitions avec une décote de **-10 % à -15 %** par rapport à la valeur intrinsèque des biens.
+- **Correction des prix :** Le rééquilibrage des prix de l'ancien permet à la Foncière AGR de sécuriser des acquisitions avec une décote de **-10 % à -15 %** par rapport à la valeur intrinsèque des biens.
 
-## 2. Le choix du support : La rupture stratégique de la Foncière Valora
+## 2. Le choix du support : La rupture stratégique de la Foncière AGR
 
 Si la résidence principale reste la première étape de construction patrimoniale pour 57 % des Français, l'investissement locatif est le véritable moteur de capitalisation.
 
-### L'investissement locatif direct vs le modèle Valora
+### L'investissement locatif direct vs le modèle AGR
 
-La gestion en direct (nue ou meublée LMNP) impose une charge mentale et une expertise technique (DPE, travaux) de plus en plus lourdes. La Foncière Valora propose une alternative d'ingénierie déléguée :
+La gestion en direct (nue ou meublée LMNP) impose une charge mentale et une expertise technique (DPE, travaux) de plus en plus lourdes. La Foncière AGR propose une alternative d'ingénierie déléguée :
 
 - **Rénovation BBC systématique :** Nous transformons les « passoires thermiques » (DPE E, F, G) en actifs de classe A ou B, captant ainsi une plus-value latente immédiate de **+10 % à +15 %**.
-- **0 € de frais d'entrée :** Contrairement aux SCPI traditionnelles qui prélèvent 8 % à 12 %, la Foncière Valora garantit que **100 % de votre capital** est investi dans l'actif dès le premier jour.
+- **0 € de frais d'entrée :** Contrairement aux SCPI traditionnelles qui prélèvent 8 % à 12 %, la Foncière AGR garantit que **100 % de votre capital** est investi dans l'actif dès le premier jour.
 
-## 3. Optimisation Fiscale : Les leviers de 2026 maîtrisés par Valora
+## 3. Optimisation Fiscale : Les leviers de 2026 maîtrisés par AGR
 
 Face à la disparition du Pinel, de nouveaux dispositifs dominent le paysage fiscal :
 
 **Le Dispositif Jeanbrun (Relance Logement)**
 
-Ce mécanisme, privilégié par la Foncière Valora, repose sur l'amortissement comptable de 80 % de la valeur du bien. Il permet de déduire jusqu'à **12 000 € par an** de vos revenus locatifs, effaçant souvent la totalité de l'impôt foncier.
+Ce mécanisme, privilégié par la Foncière AGR, repose sur l'amortissement comptable de 80 % de la valeur du bien. Il permet de déduire jusqu'à **12 000 € par an** de vos revenus locatifs, effaçant souvent la totalité de l'impôt foncier.
 
 **Le Super-Déficit Foncier**
 
-Pour les travaux de rénovation énergétique, la Foncière Valora permet d'imputer jusqu'à **21 400 €** de déficit sur le revenu global des associés jusqu'en 2027.
+Pour les travaux de rénovation énergétique, la Foncière AGR permet d'imputer jusqu'à **21 400 €** de déficit sur le revenu global des associés jusqu'en 2027.
 
 **Éligibilité PEA-PME**
 
-Les titres de la Foncière Valora sont éligibles au PEA-PME, offrant une **exonération totale d'impôt sur le revenu** après 5 ans de détention.
+Les titres de la Foncière AGR sont éligibles au PEA-PME, offrant une **exonération totale d'impôt sur le revenu** après 5 ans de détention.
 
-## 4. Pierre-Papier, Viager et Nue-Propriété : L'Analyse de la Foncière Valora
+## 4. Pierre-Papier, Viager et Nue-Propriété : L'Analyse de la Foncière AGR
 
-Le marché propose des solutions diversifiées que la Foncière Valora intègre dans ses réflexions d'arbitrage :
+Le marché propose des solutions diversifiées que la Foncière AGR intègre dans ses réflexions d'arbitrage :
 
 - **SCPI de rendement :** Bien qu'offrant une gestion passive, elles restent pénalisées par des frais élevés et une fiscalité au barème de l'impôt sur le revenu.
 - **La Nue-Propriété :** Un outil puissant pour acquérir un bien avec une décote de 20 % à 30 % sans augmenter sa base imposable, idéal pour préparer une transmission ou une retraite à long terme.
-- **Le Crowdfunding :** Pour des placements de court terme avec des intérêts entre 10 % et 12 %, mais sans la sécurité tangible de la détention d'actifs au sein d'une foncière patrimoniale comme la Foncière Valora.
+- **Le Crowdfunding :** Pour des placements de court terme avec des intérêts entre 10 % et 12 %, mais sans la sécurité tangible de la détention d'actifs au sein d'une foncière patrimoniale comme la Foncière AGR.
 
-## Conclusion : L'expertise Foncière Valora au service de votre réussite
+## Conclusion : L'expertise Foncière AGR au service de votre réussite
 
-Réussir son investissement en 2026 ne s'improvise plus. La complexité des normes énergétiques (RE2020, interdictions DPE) et l'évolution des dispositifs fiscaux exigent une approche professionnelle. En alliant une stratégie "Value-Add" (rénovation BBC) et un alignement total des intérêts (Hurdle de 6,5 %), la Foncière Valora vous permet de viser un **TRI cible supérieur à 10 % net**.
+Réussir son investissement en 2026 ne s'improvise plus. La complexité des normes énergétiques (RE2020, interdictions DPE) et l'évolution des dispositifs fiscaux exigent une approche professionnelle. En alliant une stratégie "Value-Add" (rénovation BBC) et un alignement total des intérêts (Hurdle de 6,5 %), la Foncière AGR vous permet de viser un **TRI cible supérieur à 10 % net**.
 
 *Contactez notre équipe pour découvrir nos prochaines opportunités d'investissement.*
       `
@@ -143,24 +143,24 @@ Réussir son investissement en 2026 ne s'improvise plus. La complexité des norm
       id: 19,
       title: "Top 5 des villes françaises où l'investissement locatif est le plus rentable en 2026",
       slug: "top-5-villes-investissement-locatif-rentable-2026-fonciere-valora",
-      excerpt: "Vichy, Clermont-Ferrand, Bordeaux, Lyon, Toulouse... La Foncière Valora dévoile son classement des 5 marchés immobiliers les plus performants en 2026, avec rendements, prix et stratégies à la clé.",
+      excerpt: "Vichy, Clermont-Ferrand, Bordeaux, Lyon, Toulouse... La Foncière AGR dévoile son classement des 5 marchés immobiliers les plus performants en 2026, avec rendements, prix et stratégies à la clé.",
       category: "Marché",
-      author: "La Foncière Valora",
+      author: "La Foncière AGR",
       date: "17 Mars 2026",
       readTime: "6 min",
       image: "https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=800&q=80",
       content: `
-# Top 5 des villes françaises où l'investissement locatif est le plus rentable en 2026 : L'Analyse de la Foncière Valora
+# Top 5 des villes françaises où l'investissement locatif est le plus rentable en 2026 : L'Analyse de la Foncière AGR
 
-L'année 2026 marque l'entrée dans une phase de maturité pour le marché immobilier tricolore. Avec des taux d'intérêt stabilisés entre 3,25 % et 4,20 % et un durcissement des normes énergétiques, l'investisseur doit désormais privilégier la "valeur verte" et la tension locative. Pour la Foncière Valora, la rentabilité ne se cherche plus dans la spéculation, mais dans une sélection géographique rigoureuse et une ingénierie de rénovation BBC performante.
+L'année 2026 marque l'entrée dans une phase de maturité pour le marché immobilier tricolore. Avec des taux d'intérêt stabilisés entre 3,25 % et 4,20 % et un durcissement des normes énergétiques, l'investisseur doit désormais privilégier la "valeur verte" et la tension locative. Pour la Foncière AGR, la rentabilité ne se cherche plus dans la spéculation, mais dans une sélection géographique rigoureuse et une ingénierie de rénovation BBC performante.
 
-Voici les cinq métropoles et villes moyennes identifiées par la Foncière Valora comme les gisements de performance les plus solides cette année.
+Voici les cinq métropoles et villes moyennes identifiées par la Foncière AGR comme les gisements de performance les plus solides cette année.
 
-## 1. Vichy : La pépite du haut rendement selon la Foncière Valora
+## 1. Vichy : La pépite du haut rendement selon la Foncière AGR
 
-Inscrite au patrimoine mondial de l'UNESCO, Vichy est devenue en 2026 le terrain d'excellence de la Foncière Valora. Avec un prix moyen au m² d'environ **1 930 €**, la cité thermale offre des rendements bruts dépassant souvent les **9 %**.
+Inscrite au patrimoine mondial de l'UNESCO, Vichy est devenue en 2026 le terrain d'excellence de la Foncière AGR. Avec un prix moyen au m² d'environ **1 930 €**, la cité thermale offre des rendements bruts dépassant souvent les **9 %**.
 
-La Foncière Valora concentre ses acquisitions sur le parc ancien dégradé pour y déployer une rénovation BBC systématique. Cette stratégie permet de capter une demande locative forte, alimentée par le pôle universitaire médical (kinésithérapie) et le projet de ville "AGIR 2035". En transformant des passoires thermiques en actifs DPE A ou B, la Foncière Valora sécurise une **plus-value latente immédiate de +10 % à +15 %**.
+La Foncière AGR concentre ses acquisitions sur le parc ancien dégradé pour y déployer une rénovation BBC systématique. Cette stratégie permet de capter une demande locative forte, alimentée par le pôle universitaire médical (kinésithérapie) et le projet de ville "AGIR 2035". En transformant des passoires thermiques en actifs DPE A ou B, la Foncière AGR sécurise une **plus-value latente immédiate de +10 % à +15 %**.
 
 | Indicateur | Valeur Vichy 2026 |
 |---|---|
@@ -169,11 +169,11 @@ La Foncière Valora concentre ses acquisitions sur le parc ancien dégradé pour
 | Profil locatif dominant | Étudiants, actifs médicaux, saisonniers thermaux |
 | Atout majeur | UNESCO + projet AGIR 2035 |
 
-## 2. Clermont-Ferrand : Le dynamisme étudiant au cœur de la stratégie Valora
+## 2. Clermont-Ferrand : Le dynamisme étudiant au cœur de la stratégie AGR
 
-Capitale auvergnate et berceau industriel, Clermont-Ferrand affiche en 2026 une résilience remarquable avec un prix médian des appartements anciens stabilisé autour de **2 100 €/m²**. Pour la Foncière Valora, le potentiel réside dans le bassin étudiant massif (20,2 % de la population) et l'inauguration du nouveau réseau de transport InspiRe.
+Capitale auvergnate et berceau industriel, Clermont-Ferrand affiche en 2026 une résilience remarquable avec un prix médian des appartements anciens stabilisé autour de **2 100 €/m²**. Pour la Foncière AGR, le potentiel réside dans le bassin étudiant massif (20,2 % de la population) et l'inauguration du nouveau réseau de transport InspiRe.
 
-La Foncière Valora identifie des opportunités majeures dans les quartiers universitaires (Carnot, Saint-Jacques) où la rentabilité brute avoisine les **7,2 %**. L'expertise de la Foncière Valora dans la rénovation énergétique est ici cruciale pour répondre aux exigences des jeunes actifs tout en optimisant la fiscalité via le **dispositif Jeanbrun**.
+La Foncière AGR identifie des opportunités majeures dans les quartiers universitaires (Carnot, Saint-Jacques) où la rentabilité brute avoisine les **7,2 %**. L'expertise de la Foncière AGR dans la rénovation énergétique est ici cruciale pour répondre aux exigences des jeunes actifs tout en optimisant la fiscalité via le **dispositif Jeanbrun**.
 
 | Indicateur | Valeur Clermont 2026 |
 |---|---|
@@ -182,11 +182,11 @@ La Foncière Valora identifie des opportunités majeures dans les quartiers univ
 | Profil locatif dominant | Étudiants, jeunes actifs |
 | Atout majeur | Bassin industriel stable + réseau InspiRe |
 
-## 3. Bordeaux : La valeur refuge patrimoniale de la Foncière Valora
+## 3. Bordeaux : La valeur refuge patrimoniale de la Foncière AGR
 
-Après une phase de correction nécessaire, le marché bordelais retrouve de la fluidité en 2026 avec un prix médian de **4 240 €/m²**. La Foncière Valora privilégie Bordeaux pour sa solidité patrimoniale et les projets d'infrastructure structurants comme le **RER Métropolitain** et le Grand Projet Sud-Ouest (GPSO).
+Après une phase de correction nécessaire, le marché bordelais retrouve de la fluidité en 2026 avec un prix médian de **4 240 €/m²**. La Foncière AGR privilégie Bordeaux pour sa solidité patrimoniale et les projets d'infrastructure structurants comme le **RER Métropolitain** et le Grand Projet Sud-Ouest (GPSO).
 
-La Foncière Valora cible prioritairement des immeubles de rapport en périphérie immédiate (Cenon, Lormont) où le potentiel de revalorisation est amplifié par les nouvelles dessertes. En alliant un sourcing "Off-Market" et un levier bancaire optimisé à 80 % LTC, la Foncière Valora permet à ses associés de viser un **TRI supérieur à 10 % net** sur ce marché premium.
+La Foncière AGR cible prioritairement des immeubles de rapport en périphérie immédiate (Cenon, Lormont) où le potentiel de revalorisation est amplifié par les nouvelles dessertes. En alliant un sourcing "Off-Market" et un levier bancaire optimisé à 80 % LTC, la Foncière AGR permet à ses associés de viser un **TRI supérieur à 10 % net** sur ce marché premium.
 
 | Indicateur | Valeur Bordeaux 2026 |
 |---|---|
@@ -195,11 +195,11 @@ La Foncière Valora cible prioritairement des immeubles de rapport en périphér
 | Profil locatif dominant | Cadres, étudiants, familles |
 | Atout majeur | RER Métropolitain + GPSO |
 
-## 4. Lyon : La tension locative extrême maîtrisée par la Foncière Valora
+## 4. Lyon : La tension locative extrême maîtrisée par la Foncière AGR
 
-À Lyon, la demande de logements reste structurellement supérieure à l'offre, avec un prix médian autour de **4 600 €/m²** en 2026. La Foncière Valora analyse ce marché sous le prisme de la Zone à Faibles Émissions (ZFE) et de la transition énergétique, qui redéfinissent l'attractivité des quartiers.
+À Lyon, la demande de logements reste structurellement supérieure à l'offre, avec un prix médian autour de **4 600 €/m²** en 2026. La Foncière AGR analyse ce marché sous le prisme de la Zone à Faibles Émissions (ZFE) et de la transition énergétique, qui redéfinissent l'attractivité des quartiers.
 
-La Foncière Valora investit dans des secteurs en mutation comme le 8e et le 9e arrondissement, captant une "prime à la centralité" tout en rénovant des actifs énergivores en logements BBC de haute qualité. Ce modèle permet à la Foncière Valora de maintenir un **taux d'occupation cible supérieur à 98 %**, garantissant des flux de revenus stables et pérennes.
+La Foncière AGR investit dans des secteurs en mutation comme le 8e et le 9e arrondissement, captant une "prime à la centralité" tout en rénovant des actifs énergivores en logements BBC de haute qualité. Ce modèle permet à la Foncière AGR de maintenir un **taux d'occupation cible supérieur à 98 %**, garantissant des flux de revenus stables et pérennes.
 
 | Indicateur | Valeur Lyon 2026 |
 |---|---|
@@ -208,11 +208,11 @@ La Foncière Valora investit dans des secteurs en mutation comme le 8e et le 9e 
 | Profil locatif dominant | Cadres, étudiants, familles |
 | Atout majeur | ZFE + tension locative structurelle |
 
-## 5. Toulouse : L'effet LGV anticipé par la Foncière Valora
+## 5. Toulouse : L'effet LGV anticipé par la Foncière AGR
 
-Surnommée la "Ville Rose", Toulouse confirme son attractivité en 2026 avec une croissance démographique soutenue et un prix au m² d'environ **3 749 €**. La Foncière Valora surveille de près l'avancement de la **ligne LGV Bordeaux-Toulouse**, qui placera la ville à seulement 3h10 de Paris.
+Surnommée la "Ville Rose", Toulouse confirme son attractivité en 2026 avec une croissance démographique soutenue et un prix au m² d'environ **3 749 €**. La Foncière AGR surveille de près l'avancement de la **ligne LGV Bordeaux-Toulouse**, qui placera la ville à seulement 3h10 de Paris.
 
-La Foncière Valora recommande Toulouse pour une stratégie mixte alliant rendement immédiat (environ **4,9 % net**) et forte perspective de plus-value à terme. L'ingénierie financière de la Foncière Valora et son absence de frais d'entrée (0 €) permettent de maximiser l'effet de capitalisation dès le premier jour d'investissement.
+La Foncière AGR recommande Toulouse pour une stratégie mixte alliant rendement immédiat (environ **4,9 % net**) et forte perspective de plus-value à terme. L'ingénierie financière de la Foncière AGR et son absence de frais d'entrée (0 €) permettent de maximiser l'effet de capitalisation dès le premier jour d'investissement.
 
 | Indicateur | Valeur Toulouse 2026 |
 |---|---|
@@ -221,15 +221,15 @@ La Foncière Valora recommande Toulouse pour une stratégie mixte alliant rendem
 | Profil locatif dominant | Étudiants, ingénieurs aéronautique |
 | Atout majeur | LGV Bordeaux-Toulouse + croissance démographique |
 
-## Pourquoi choisir la Foncière Valora pour vos investissements en 2026 ?
+## Pourquoi choisir la Foncière AGR pour vos investissements en 2026 ?
 
-Investir en direct ou via des SCPI classiques en 2026 comporte des limites : frais d'entrée élevés (8 à 12 %) et gestion complexe des normes BBC. La Foncière Valora révolutionne ce modèle avec :
+Investir en direct ou via des SCPI classiques en 2026 comporte des limites : frais d'entrée élevés (8 à 12 %) et gestion complexe des normes BBC. La Foncière AGR révolutionne ce modèle avec :
 
 - **0 € de frais d'entrée :** 100 % de votre capital est investi dans l'actif dès le départ.
 - **Performance alignée :** la direction ne perçoit sa rémunération qu'après avoir versé un rendement prioritaire de **6,5 % par an** aux associés.
-- **Fiscalité optimisée :** les titres de la Foncière Valora sont éligibles au **PEA-PME**, offrant une exonération totale d'impôt sur le revenu après 5 ans.
+- **Fiscalité optimisée :** les titres de la Foncière AGR sont éligibles au **PEA-PME**, offrant une exonération totale d'impôt sur le revenu après 5 ans.
 
-Bâtissez votre patrimoine résidentiel de demain avec la Foncière Valora. Rejoignez notre cercle d'associés dès aujourd'hui pour accéder à nos opportunités Off-Market.
+Bâtissez votre patrimoine résidentiel de demain avec la Foncière AGR. Rejoignez notre cercle d'associés dès aujourd'hui pour accéder à nos opportunités Off-Market.
 
 *Contactez notre équipe pour découvrir nos prochaines acquisitions disponibles.*
       `
@@ -240,14 +240,14 @@ Bâtissez votre patrimoine résidentiel de demain avec la Foncière Valora. Rejo
       slug: "taxe-fonciere-2026-calcul-exonerations-reductions",
       excerpt: "Propriétaire, savez-vous vraiment comment est calculée votre taxe foncière ? Découvrez les mécanismes de calcul, les exonérations totales et les dégrèvements auxquels vous pouvez prétendre.",
       category: "Fiscalité",
-      author: "La Foncière Valora",
+      author: "La Foncière AGR",
       date: "17 Mars 2026",
       readTime: "7 min",
       image: "https://images.unsplash.com/photo-1554224154-26032ffc0d07?w=800&q=80",
       content: `
 # Taxe Foncière 2026 : Mode de Calcul, Exonérations et Réductions
 
-En tant que propriétaire, la taxe foncière est votre participation directe au financement des services publics de votre commune (écoles, voirie, parcs...). La Foncière Valora vous explique comment elle est calculée et comment vous pouvez, sous conditions, en réduire le montant.
+En tant que propriétaire, la taxe foncière est votre participation directe au financement des services publics de votre commune (écoles, voirie, parcs...). La Foncière AGR vous explique comment elle est calculée et comment vous pouvez, sous conditions, en réduire le montant.
 
 ## Qui est concerné par la taxe foncière ?
 
@@ -322,7 +322,7 @@ Vous devez adresser une demande d'exonération au centre des impôts **dans les 
 
 Certaines collectivités territoriales peuvent, sur délibération, exonérer **totalement ou partiellement** de taxe foncière pendant 3 ans les propriétaires réalisant des **travaux d'économie d'énergie**.
 
-C'est un levier particulièrement intéressant pour les investisseurs qui rénovent des logements vers une meilleure classe DPE, comme le pratique systématiquement la Foncière Valora dans le cadre de ses réhabilitations BBC.
+C'est un levier particulièrement intéressant pour les investisseurs qui rénovent des logements vers une meilleure classe DPE, comme le pratique systématiquement la Foncière AGR dans le cadre de ses réhabilitations BBC.
 
 ### Dégrèvement d'office de 100 € pour les 65-75 ans
 
@@ -355,9 +355,9 @@ Le dégrèvement est calculé mois par mois, du premier jour au dernier jour de 
 
 ## Ce que cela change pour un investisseur en foncière
 
-Pour un investisseur détenant des parts dans une structure comme la Foncière Valora, la taxe foncière est une charge opérationnelle intégrée à la gestion des actifs. Elle vient en déduction des revenus fonciers imposables, réduisant ainsi l'assiette taxable.
+Pour un investisseur détenant des parts dans une structure comme la Foncière AGR, la taxe foncière est une charge opérationnelle intégrée à la gestion des actifs. Elle vient en déduction des revenus fonciers imposables, réduisant ainsi l'assiette taxable.
 
-Combinée au **dispositif Jeanbrun** (amortissement des biens) et à l'**éligibilité PEA-PME**, la structuration fiscale globale permet à la Foncière Valora de maximiser le rendement net pour ses associés, en optimisant chaque poste de charge — y compris la taxe foncière.
+Combinée au **dispositif Jeanbrun** (amortissement des biens) et à l'**éligibilité PEA-PME**, la structuration fiscale globale permet à la Foncière AGR de maximiser le rendement net pour ses associés, en optimisant chaque poste de charge — y compris la taxe foncière.
 
 *Vous souhaitez en savoir plus sur l'optimisation fiscale de votre patrimoine immobilier ? Contactez notre équipe.*
       `
@@ -368,14 +368,14 @@ Combinée au **dispositif Jeanbrun** (amortissement des biens) et à l'**éligib
       slug: "societe-fonciere-comment-creer-financer-projet-immobilier",
       excerpt: "Structure, avantages, fiscalité, formes juridiques, étapes de création... Tout ce qu'il faut savoir pour lancer votre société foncière et optimiser votre patrimoine immobilier.",
       category: "Investissement",
-      author: "La Foncière Valora",
+      author: "La Foncière AGR",
       date: "17 Mars 2026",
       readTime: "5 min",
       image: "https://images.unsplash.com/photo-1560520653-9e0e4c89eb11?w=800&q=80",
       content: `
 # Société Foncière : Comment Créer et Financer un Projet Immobilier ?
 
-Une société foncière est une structure spécialisée dans l'acquisition, la gestion et la valorisation de biens immobiliers. Son objectif principal est de générer des revenus locatifs réguliers et d'augmenter la valeur de son patrimoine à long terme. Adaptée aussi bien aux particuliers qu'aux investisseurs institutionnels, elle joue un rôle clé sur le marché immobilier. La Foncière Valora vous explique tout.
+Une société foncière est une structure spécialisée dans l'acquisition, la gestion et la valorisation de biens immobiliers. Son objectif principal est de générer des revenus locatifs réguliers et d'augmenter la valeur de son patrimoine à long terme. Adaptée aussi bien aux particuliers qu'aux investisseurs institutionnels, elle joue un rôle clé sur le marché immobilier. La Foncière AGR vous explique tout.
 
 ## Qu'est-ce qu'une foncière ?
 
@@ -460,7 +460,7 @@ C'est la forme la plus flexible, idéale pour des projets d'investissement patri
 - Des statuts adaptables aux besoins des associés
 - L'éligibilité au PEA-PME
 
-C'est la structure choisie par la Foncière Valora pour maximiser la flexibilité et l'attractivité fiscale pour ses associés.
+C'est la structure choisie par la Foncière AGR pour maximiser la flexibilité et l'attractivité fiscale pour ses associés.
 
 **La SARL immobilière**
 
@@ -525,43 +525,43 @@ Le financement d'une foncière repose sur trois leviers principaux : les apports
 
 La SCI (Société Civile Immobilière) est une structure à objet civil, adaptée à la gestion patrimoniale ou familiale. La foncière, le plus souvent constituée en SAS ou SARL, peut exercer des activités commerciales (achat-revente, location à grande échelle) et accueille plus facilement des investisseurs extérieurs. La foncière est également plus adaptée aux levées de fonds et à l'éligibilité PEA-PME.
 
-*Vous souhaitez en savoir plus sur le modèle de la Foncière Valora ? Contactez notre équipe pour découvrir nos prochaines opportunités d'investissement.*
+*Vous souhaitez en savoir plus sur le modèle de la Foncière AGR ? Contactez notre équipe pour découvrir nos prochaines opportunités d'investissement.*
       `
     },
     {
       id: 16,
-      title: "0€ de Frais d'Entrée : Pourquoi la Foncière Valora révolutionne l'Investissement Immobilier en 2026",
+      title: "0€ de Frais d'Entrée : Pourquoi la Foncière AGR révolutionne l'Investissement Immobilier en 2026",
       slug: "zero-frais-entree-fonciere-valora-revolutionne-investissement-immobilier-2026",
-      excerpt: "Là où les SCPI amputent votre capital dès le premier jour, la Foncière Valora garantit que 100% de votre apport est injecté dans l'actif. Découvrez le modèle qui redéfinit les standards de l'investissement résidentiel.",
+      excerpt: "Là où les SCPI amputent votre capital dès le premier jour, la Foncière AGR garantit que 100% de votre apport est injecté dans l'actif. Découvrez le modèle qui redéfinit les standards de l'investissement résidentiel.",
       category: "Investissement",
-      author: "La Foncière Valora",
+      author: "La Foncière AGR",
       date: "17 Mars 2026",
       readTime: "6 min",
       image: "https://images.unsplash.com/photo-1563986768609-322da13575f3?w=800&q=80",
       content: `
-# 0€ de Frais d'Entrée : Pourquoi la Foncière Valora révolutionne l'Investissement Immobilier en 2026
+# 0€ de Frais d'Entrée : Pourquoi la Foncière AGR révolutionne l'Investissement Immobilier en 2026
 
-Dans un marché immobilier français en phase de stabilisation, le choix du véhicule d'investissement ne dépend plus seulement de l'emplacement, mais de la structure de frais. En 2026, la Foncière Valora s'impose comme le modèle de référence pour les investisseurs avisés en supprimant la barrière historique des frais de souscription. Là où les placements traditionnels amputent votre capital dès le premier jour, la Foncière Valora garantit que **100 % de votre apport** est injecté directement dans l'actif immobilier.
+Dans un marché immobilier français en phase de stabilisation, le choix du véhicule d'investissement ne dépend plus seulement de l'emplacement, mais de la structure de frais. En 2026, la Foncière AGR s'impose comme le modèle de référence pour les investisseurs avisés en supprimant la barrière historique des frais de souscription. Là où les placements traditionnels amputent votre capital dès le premier jour, la Foncière AGR garantit que **100 % de votre apport** est injecté directement dans l'actif immobilier.
 
-## 1. Le constat de la Foncière Valora : Les limites de la "Pierre-Papier" classique
+## 1. Le constat de la Foncière AGR : Les limites de la "Pierre-Papier" classique
 
-Pour la Foncière Valora, le modèle des SCPI traditionnelles est devenu obsolète pour les profils en quête de performance pure. Avec des frais d'entrée oscillant entre **8 % et 12 %**, un investisseur met souvent plusieurs années simplement pour retrouver sa mise initiale.
+Pour la Foncière AGR, le modèle des SCPI traditionnelles est devenu obsolète pour les profils en quête de performance pure. Avec des frais d'entrée oscillant entre **8 % et 12 %**, un investisseur met souvent plusieurs années simplement pour retrouver sa mise initiale.
 
-La Foncière Valora a fait un choix radical : **0 € de frais d'entrée** et **0 € de frais de gestion fixes**. Cette transparence totale permet à la Foncière Valora de maximiser l'effet de levier dès l'acquisition. Pour un investissement de 50 000 €, c'est la totalité de cette somme qui travaille pour vous au sein de la Foncière Valora, et non 44 000 € après déduction des commissions de souscription habituelles.
+La Foncière AGR a fait un choix radical : **0 € de frais d'entrée** et **0 € de frais de gestion fixes**. Cette transparence totale permet à la Foncière AGR de maximiser l'effet de levier dès l'acquisition. Pour un investissement de 50 000 €, c'est la totalité de cette somme qui travaille pour vous au sein de la Foncière AGR, et non 44 000 € après déduction des commissions de souscription habituelles.
 
-## 2. L'Alignement d'Intérêts : La signature de la Foncière Valora
+## 2. L'Alignement d'Intérêts : La signature de la Foncière AGR
 
-Le succès de la Foncière Valora repose sur un principe éthique et financier fort : l'alignement total des intérêts entre les gérants et les associés. Le modèle de rémunération de la Foncière Valora est exclusivement indexé sur la performance réelle.
+Le succès de la Foncière AGR repose sur un principe éthique et financier fort : l'alignement total des intérêts entre les gérants et les associés. Le modèle de rémunération de la Foncière AGR est exclusivement indexé sur la performance réelle.
 
-**Le Rendement Prioritaire (Hurdle) :** La direction de la Foncière Valora ne perçoit sa commission de surperformance (carried interest) qu'une fois que les investisseurs ont récupéré l'intégralité de leur capital majoré d'un rendement de **6,5 % par an**.
+**Le Rendement Prioritaire (Hurdle) :** La direction de la Foncière AGR ne perçoit sa commission de surperformance (carried interest) qu'une fois que les investisseurs ont récupéré l'intégralité de leur capital majoré d'un rendement de **6,5 % par an**.
 
-**La Stratégie "Win-Win" :** Ce mécanisme garantit que la Foncière Valora ne gagne que si ses associés gagnent, transformant la gestion immobilière en un partenariat de croissance à long terme.
+**La Stratégie "Win-Win" :** Ce mécanisme garantit que la Foncière AGR ne gagne que si ses associés gagnent, transformant la gestion immobilière en un partenariat de croissance à long terme.
 
-## 3. Expertise Technique : La Rénovation BBC par la Foncière Valora
+## 3. Expertise Technique : La Rénovation BBC par la Foncière AGR
 
-Au-delà de sa structure financière, la Foncière Valora tire sa performance de son expertise de terrain. Sa mission est claire : acquérir des immeubles entiers à fort potentiel en zones tendues (Bordeaux, Lyon, Vichy, Clermont-Ferrand) pour les transformer systématiquement en actifs performants **DPE A ou B**.
+Au-delà de sa structure financière, la Foncière AGR tire sa performance de son expertise de terrain. Sa mission est claire : acquérir des immeubles entiers à fort potentiel en zones tendues (Bordeaux, Lyon, Vichy, Clermont-Ferrand) pour les transformer systématiquement en actifs performants **DPE A ou B**.
 
-Grâce à son réseau intégré de 30 entreprises de BTP partenaires, la Foncière Valora maîtrise l'intégralité de la chaîne de valeur :
+Grâce à son réseau intégré de 30 entreprises de BTP partenaires, la Foncière AGR maîtrise l'intégralité de la chaîne de valeur :
 
 - **Sourcing Off-Market :** Accès à des actifs avec une décote de −10 % à −15 %.
 - **Ingénierie Bâtiment :** Rénovation globale BBC permettant d'extraire une "valeur verte" immédiate.
@@ -569,15 +569,15 @@ Grâce à son réseau intégré de 30 entreprises de BTP partenaires, la Fonciè
 
 ## 4. Une Fiscalité d'Exception en 2026 : Le PEA-PME
 
-Investir dans la Foncière Valora, c'est aussi choisir le cadre fiscal le plus avantageux de 2026. Les actions de la Foncière Valora sont **éligibles au PEA-PME**.
+Investir dans la Foncière AGR, c'est aussi choisir le cadre fiscal le plus avantageux de 2026. Les actions de la Foncière AGR sont **éligibles au PEA-PME**.
 
-Ce dispositif permet aux associés de la Foncière Valora de bénéficier d'une **exonération totale d'impôt sur le revenu (12,8 %)** sur les gains capitalisés et les dividendes après 5 ans de détention. En substituant la "Flat Tax" de 30 % par un taux réduit de 17,2 % (prélèvements sociaux uniquement), la Foncière Valora booste mécaniquement le rendement net final de votre patrimoine.
+Ce dispositif permet aux associés de la Foncière AGR de bénéficier d'une **exonération totale d'impôt sur le revenu (12,8 %)** sur les gains capitalisés et les dividendes après 5 ans de détention. En substituant la "Flat Tax" de 30 % par un taux réduit de 17,2 % (prélèvements sociaux uniquement), la Foncière AGR booste mécaniquement le rendement net final de votre patrimoine.
 
-## Conclusion : Bâtir l'avenir avec la Foncière Valora
+## Conclusion : Bâtir l'avenir avec la Foncière AGR
 
-En alliant un modèle sans frais d'entrée, une expertise de rénovation BBC et un cadre fiscal privilégié, la Foncière Valora redéfinit les standards de l'investissement résidentiel. Avec un **TRI cible supérieur à 10 % net**, la Foncière Valora démontre que l'immobilier de demain se construit sur la transparence et la performance technique.
+En alliant un modèle sans frais d'entrée, une expertise de rénovation BBC et un cadre fiscal privilégié, la Foncière AGR redéfinit les standards de l'investissement résidentiel. Avec un **TRI cible supérieur à 10 % net**, la Foncière AGR démontre que l'immobilier de demain se construit sur la transparence et la performance technique.
 
-Rejoignez le cercle des associés de la Foncière Valora et participez à la création de valeur immobilière durable.
+Rejoignez le cercle des associés de la Foncière AGR et participez à la création de valeur immobilière durable.
 
 *Contactez notre équipe pour découvrir nos prochaines opportunités d'investissement.*
       `
@@ -588,7 +588,7 @@ Rejoignez le cercle des associés de la Foncière Valora et participez à la cr�
       slug: "dispositif-jeanbrun-2026-guide-complet-investissement-locatif",
       excerpt: "Après le Pinel, découvrez le nouveau dispositif Jeanbrun : un mécanisme d'amortissement comptable révolutionnaire pour l'investissement locatif en 2026. Guide complet des conditions, taux et stratégies.",
       category: "Fiscalité",
-      author: "La Foncière Valora",
+      author: "La Foncière AGR",
       date: "17 Mars 2026",
       readTime: "9 min",
       image: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&q=80",
@@ -644,32 +644,32 @@ Plus votre Tranche Marginale d'Imposition (TMI) est élevée, plus l'effet de le
     },
     {
       id: 15,
-      title: "Où investir en France en 2026 ? Les critères de choix et stratégies de la Foncière Valora",
+      title: "Où investir en France en 2026 ? Les critères de choix et stratégies de la Foncière AGR",
       slug: "ou-investir-france-2026-criteres-strategies-fonciere-valora",
-      excerpt: "Tension locative, rénovation BBC, dispositif Jeanbrun, PEA-PME... La Foncière Valora dévoile ses critères de sélection et ses zones d'intervention prioritaires pour maximiser le rendement en 2026.",
+      excerpt: "Tension locative, rénovation BBC, dispositif Jeanbrun, PEA-PME... La Foncière AGR dévoile ses critères de sélection et ses zones d'intervention prioritaires pour maximiser le rendement en 2026.",
       category: "Investissement",
-      author: "La Foncière Valora",
+      author: "La Foncière AGR",
       date: "17 Mars 2026",
       readTime: "7 min",
       image: "https://images.unsplash.com/photo-1486325212027-8081e485255e?w=800&q=80",
       content: `
-# Où investir en France en 2026 ? Les critères de choix et stratégies de la Foncière Valora
+# Où investir en France en 2026 ? Les critères de choix et stratégies de la Foncière AGR
 
-Le marché immobilier français de 2026 est entré dans une phase de normalisation après les cycles de correction de 2024-2025. Pour la Foncière Valora, cette période n'est plus à la spéculation aveugle, mais à l'investissement "Value-Add" : créer de la valeur par la transformation technique et la conformité environnementale.
+Le marché immobilier français de 2026 est entré dans une phase de normalisation après les cycles de correction de 2024-2025. Pour la Foncière AGR, cette période n'est plus à la spéculation aveugle, mais à l'investissement "Value-Add" : créer de la valeur par la transformation technique et la conformité environnementale.
 
-## 1. La Tension Locative : Le filtre n°1 de la Foncière Valora
+## 1. La Tension Locative : Le filtre n°1 de la Foncière AGR
 
-- **Zones Tendues :** La Foncière Valora privilégie les métropoles et leurs premières couronnes (Zones A bis, A et B1) où l'offre de logements est structurellement déficitaire.
-- **Marchés Secondaires Dynamiques :** La Foncière Valora identifie des opportunités à haut rendement dans des villes comme Vichy ou Clermont-Ferrand, où la pression locative est alimentée par des pôles universitaires et médicaux en expansion.
+- **Zones Tendues :** La Foncière AGR privilégie les métropoles et leurs premières couronnes (Zones A bis, A et B1) où l'offre de logements est structurellement déficitaire.
+- **Marchés Secondaires Dynamiques :** La Foncière AGR identifie des opportunités à haut rendement dans des villes comme Vichy ou Clermont-Ferrand, où la pression locative est alimentée par des pôles universitaires et médicaux en expansion.
 
-## 2. L'Obsolescence Énergétique : Le moteur de performance Valora
+## 2. L'Obsolescence Énergétique : Le moteur de performance AGR
 
-- **La Décote à l'Achat :** La Foncière Valora cible des immeubles classés E, F ou G, avec une décote de −10 % à −15 % par rapport au prix du marché "vert".
+- **La Décote à l'Achat :** La Foncière AGR cible des immeubles classés E, F ou G, avec une décote de −10 % à −15 % par rapport au prix du marché "vert".
 - **La Transformation BBC :** L'objectif systématique est de porter ces actifs au niveau DPE A ou B, sécurisant une plus-value latente de +10 % à +15 % et garantissant la conformité aux interdictions de louer de 2028 et 2034.
 
 ## 3. L'Ingénierie Financière et l'Effet de Levier
 
-- **LTC Cible de 80 % :** La Foncière Valora finance jusqu'à 80 % du coût total (acquisition + travaux). Avec des taux stabilisés autour de 3,25 % sur 20 ans, le levier permet de viser un **TRI cible supérieur à 10 % net**.
+- **LTC Cible de 80 % :** La Foncière AGR finance jusqu'à 80 % du coût total (acquisition + travaux). Avec des taux stabilisés autour de 3,25 % sur 20 ans, le levier permet de viser un **TRI cible supérieur à 10 % net**.
 - **Alignement d'Intérêts :** Rendement prioritaire (hurdle) de 6,5 %. La direction ne perçoit de carried interest qu'une fois cet objectif atteint pour les associés.
 
 ## 4. Le Cadre Fiscal : Dispositif Jeanbrun et PEA-PME
@@ -677,7 +677,7 @@ Le marché immobilier français de 2026 est entré dans une phase de normalisati
 - **Le Dispositif Jeanbrun :** Permet d'amortir fiscalement 80 % de la valeur du bien, effaçant la quasi-totalité de l'imposition sur les revenus locatifs.
 - **Éligibilité PEA-PME :** **Exonération totale d'impôt sur le revenu (12,8 %)** sur les gains et plus-values après 5 ans de détention.
 
-## 5. Les Zones d'Intervention de la Foncière Valora en 2026
+## 5. Les Zones d'Intervention de la Foncière AGR en 2026
 
 - **Bordeaux :** Solidité patrimoniale et impact du futur RER Métropolitain.
 - **Lyon :** Tension locative extrême et opportunités créées par la ZFE.
@@ -686,55 +686,55 @@ Le marché immobilier français de 2026 est entré dans une phase de normalisati
 
 ## Conclusion
 
-Investir en France en 2026 demande de maîtriser une chaîne de valeur complexe : sourcing exclusif, ingénierie BTP BBC, fiscalité Jeanbrun et financement optimisé. La Foncière Valora offre cette expertise clé en main avec un modèle unique : **0 € de frais d'entrée** et un alignement total sur votre réussite patrimoniale.
+Investir en France en 2026 demande de maîtriser une chaîne de valeur complexe : sourcing exclusif, ingénierie BTP BBC, fiscalité Jeanbrun et financement optimisé. La Foncière AGR offre cette expertise clé en main avec un modèle unique : **0 € de frais d'entrée** et un alignement total sur votre réussite patrimoniale.
 
-Bâtissez l'immobilier résidentiel de demain. Rejoignez le cercle d'associés de la Foncière Valora.
+Bâtissez l'immobilier résidentiel de demain. Rejoignez le cercle d'associés de la Foncière AGR.
 
 *Contactez notre équipe pour découvrir nos prochaines opportunités d'investissement.*
       `
     },
     {
       id: 14,
-      title: "Investir à Lyon en 2026 : L'Analyse Stratégique de la Foncière Valora sur le Marché de la Métropole",
+      title: "Investir à Lyon en 2026 : L'Analyse Stratégique de la Foncière AGR sur le Marché de la Métropole",
       slug: "investir-lyon-2026-analyse-strategique-fonciere-valora",
-      excerpt: "Prix, ZFE, dispositif Jeanbrun, rénovation BBC... La Foncière Valora décrypte le marché lyonnais 2026 et ses opportunités dans les arrondissements en pleine mutation.",
+      excerpt: "Prix, ZFE, dispositif Jeanbrun, rénovation BBC... La Foncière AGR décrypte le marché lyonnais 2026 et ses opportunités dans les arrondissements en pleine mutation.",
       category: "Marché",
-      author: "La Foncière Valora",
+      author: "La Foncière AGR",
       date: "17 Mars 2026",
       readTime: "7 min",
       image: "https://images.unsplash.com/photo-1583422409516-2895a77efded?w=800&q=80",
       content: `
-# Investir à Lyon en 2026 : L'Analyse Stratégique de la Foncière Valora sur le Marché de la Métropole
+# Investir à Lyon en 2026 : L'Analyse Stratégique de la Foncière AGR sur le Marché de la Métropole
 
-En ce premier semestre 2026, Lyon confirme sa position de locomotive de l'immobilier résidentiel français. Après une phase de correction salutaire, le marché lyonnais amorce un redémarrage prudent, porté par une stabilisation des taux de crédit et une demande locative qui reste structurellement insatisfaite. Pour la Foncière Valora, Lyon n'est pas seulement un marché de rendement, c'est un territoire d'excellence pour l'ingénierie de rénovation BBC.
+En ce premier semestre 2026, Lyon confirme sa position de locomotive de l'immobilier résidentiel français. Après une phase de correction salutaire, le marché lyonnais amorce un redémarrage prudent, porté par une stabilisation des taux de crédit et une demande locative qui reste structurellement insatisfaite. Pour la Foncière AGR, Lyon n'est pas seulement un marché de rendement, c'est un territoire d'excellence pour l'ingénierie de rénovation BBC.
 
 ## 1. État du Marché Lyonnais au 1er Mars 2026
 
 Au premier trimestre 2026, le prix médian immobilier à Lyon s'établit à **4 596 €/m²**, affichant une progression de +4,9 % sur un an.
 
 - **L'Hypercentre et la Croix-Rousse :** Le 2e arrondissement (6 287 €/m²) et le 6e restent les secteurs les plus onéreux. Le 4e arrondissement repasse symboliquement la barre des 5 000 €/m².
-- **Le 9e Arrondissement :** Avec 3 760 €/m², c'est le secteur le plus abordable de la ville, et aussi celui qui enregistre la plus forte hausse annuelle (+0,8 %). La Foncière Valora y identifie des immeubles à fort potentiel de rénovation thermique.
+- **Le 9e Arrondissement :** Avec 3 760 €/m², c'est le secteur le plus abordable de la ville, et aussi celui qui enregistre la plus forte hausse annuelle (+0,8 %). La Foncière AGR y identifie des immeubles à fort potentiel de rénovation thermique.
 - **Le 8e Arrondissement :** Boosté par le prolongement du tramway T6, ce secteur attire les investisseurs à la recherche de rendements supérieurs à **9 % brut** avant rénovation.
 
-## 2. La Stratégie Valora : Créer de la Valeur face aux Enjeux de la ZFE
+## 2. La Stratégie AGR : Créer de la Valeur face aux Enjeux de la ZFE
 
 L'année 2026 marque un tournant réglementaire majeur à Lyon avec le démarrage des verbalisations Crit'Air 3 dès juillet 2026, renforçant la prime à la centralité et à la performance énergétique.
 
-La Foncière Valora concentre ses acquisitions sur des actifs énergivores (DPE D, E ou F) pour les transformer en BBC (DPE A ou B) :
+La Foncière AGR concentre ses acquisitions sur des actifs énergivores (DPE D, E ou F) pour les transformer en BBC (DPE A ou B) :
 
 - **Une valorisation renforcée :** Plus-value latente de +10 % à +15 % dès la livraison.
 - **Une résilience locative :** Taux d'occupation cible supérieur à **98 %** grâce à des charges énergétiques divisées par trois.
 
 ## 3. Optimisation Fiscale : Le Dispositif Jeanbrun 2026 à Lyon
 
-En s'engageant sur une location nue de 9 ans, la Foncière Valora déduit chaque année une fraction de la valeur du bâti (80 % du prix d'acquisition) :
+En s'engageant sur une location nue de 9 ans, la Foncière AGR déduit chaque année une fraction de la valeur du bâti (80 % du prix d'acquisition) :
 
 - **Taux d'amortissement :** Entre 3,5 % et 5,5 % par an selon le niveau de loyer social choisi.
 - **Super-Déficit Foncier :** Jusqu'à **21 400 €** de déficit imputable sur le revenu global des associés (dispositif renforcé rénovation énergétique jusqu'en 2027).
 
-## 4. Pourquoi choisir le modèle Foncière Valora pour investir à Lyon ?
+## 4. Pourquoi choisir le modèle Foncière AGR pour investir à Lyon ?
 
-| Critères | SCPI de Rendement | Foncière Valora |
+| Critères | SCPI de Rendement | Foncière AGR |
 |---|---|---|
 | Frais d'entrée | 8 à 12 % | **0 € (100 % investi J1)** |
 | Frais de gestion | 10 à 15 % / loyers | **0 € de frais fixes** |
@@ -745,101 +745,101 @@ Le modèle garantit un alignement total des intérêts : les fondateurs ne perç
 
 ## Conclusion
 
-En 2026, l'immobilier lyonnais exige une expertise multidimensionnelle : technique (BBC), juridique (ZFE, Jeanbrun) et financière (LTC 80 %). En alliant un sourcing exclusif et un modèle sans frais d'entrée, la Foncière Valora transforme les contraintes énergétiques de la métropole en un puissant moteur de capitalisation durable.
+En 2026, l'immobilier lyonnais exige une expertise multidimensionnelle : technique (BBC), juridique (ZFE, Jeanbrun) et financière (LTC 80 %). En alliant un sourcing exclusif et un modèle sans frais d'entrée, la Foncière AGR transforme les contraintes énergétiques de la métropole en un puissant moteur de capitalisation durable.
 
 *Contactez notre équipe pour découvrir nos prochaines opportunités d'investissement à Lyon.*
       `
     },
     {
       id: 13,
-      title: "Investir à Paris en 2026 : Stratégies et Opportunités avec la Foncière Valora",
+      title: "Investir à Paris en 2026 : Stratégies et Opportunités avec la Foncière AGR",
       slug: "investir-paris-2026-strategies-fonciere-valora",
-      excerpt: "Soft landing, rénovation BBC, dispositif Jeanbrun... La Foncière Valora décrypte le marché parisien 2026 et ses opportunités d'extraction de valeur verte dans les arrondissements en mutation.",
+      excerpt: "Soft landing, rénovation BBC, dispositif Jeanbrun... La Foncière AGR décrypte le marché parisien 2026 et ses opportunités d'extraction de valeur verte dans les arrondissements en mutation.",
       category: "Marché",
-      author: "La Foncière Valora",
+      author: "La Foncière AGR",
       date: "17 Mars 2026",
       readTime: "7 min",
       image: "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=800&q=80",
       content: `
-# Investir à Paris en 2026 : Stratégies et Opportunités avec la Foncière Valora
+# Investir à Paris en 2026 : Stratégies et Opportunités avec la Foncière AGR
 
-Le marché immobilier parisien entre en 2026 dans une phase de "soft landing" (atterrissage en douceur) après les corrections de ces dernières années. Avec un prix médian stabilisé autour de **10 400 €/m²**, la capitale confirme son statut de valeur refuge absolue pour les investisseurs institutionnels et privés. Pour la Foncière Valora, Paris en 2026 n'est plus un marché de spéculation, mais un terrain d'excellence pour l'extraction de la "valeur verte" par la rénovation BBC.
+Le marché immobilier parisien entre en 2026 dans une phase de "soft landing" (atterrissage en douceur) après les corrections de ces dernières années. Avec un prix médian stabilisé autour de **10 400 €/m²**, la capitale confirme son statut de valeur refuge absolue pour les investisseurs institutionnels et privés. Pour la Foncière AGR, Paris en 2026 n'est plus un marché de spéculation, mais un terrain d'excellence pour l'extraction de la "valeur verte" par la rénovation BBC.
 
 ## 1. L'état du marché parisien en 2026 : Une reprise sélective
 
-Début 2026, les transactions repartent à la hausse grâce à des conditions de financement plus prévisibles, avec des taux moyens observés par la Foncière Valora autour de **3,25 % sur 20 ans**.
+Début 2026, les transactions repartent à la hausse grâce à des conditions de financement plus prévisibles, avec des taux moyens observés par la Foncière AGR autour de **3,25 % sur 20 ans**.
 
-### Disparités par arrondissement (Analyses Foncière Valora T1 2026)
+### Disparités par arrondissement (Analyses Foncière AGR T1 2026)
 
 - **Le sommet du marché :** Le 6e et le 7e arrondissement se maintiennent entre 13 500 € et 15 000 €/m², portés par une demande internationale insensible aux cycles.
 - **Les arrondissements dynamiques :** Le 3e (Haut Marais) et le 8e affichent les plus fortes progressions (+2,1 % sur un an).
-- **Les gisements de rendement :** La Foncière Valora identifie des opportunités stratégiques dans les 13e, 18e, 19e et 20e arrondissements, où les prix descendent parfois sous les **8 500 €/m²** dans certains micro-quartiers en pleine mutation.
+- **Les gisements de rendement :** La Foncière AGR identifie des opportunités stratégiques dans les 13e, 18e, 19e et 20e arrondissements, où les prix descendent parfois sous les **8 500 €/m²** dans certains micro-quartiers en pleine mutation.
 
-## 2. La transition énergétique : Le levier de performance de la Foncière Valora
+## 2. La transition énergétique : Le levier de performance de la Foncière AGR
 
-- **Sourcing Off-Market :** Grâce à ses 45 agents partenaires, la Foncière Valora accède à des immeubles entiers classés E ou F avec une décote de −10 % à −15 %.
-- **Ingénierie BBC :** La Foncière Valora transforme ces biens en actifs de classe DPE A ou B, garantissant une pérennité locative totale face aux interdictions climatiques de 2028 et 2034.
-- **Super-Déficit Foncier :** Les travaux pilotés par la Foncière Valora permettent d'optimiser fiscalement l'investissement via le déficit foncier renforcé à **21 400 € par an** jusqu'en 2027.
+- **Sourcing Off-Market :** Grâce à ses 45 agents partenaires, la Foncière AGR accède à des immeubles entiers classés E ou F avec une décote de −10 % à −15 %.
+- **Ingénierie BBC :** La Foncière AGR transforme ces biens en actifs de classe DPE A ou B, garantissant une pérennité locative totale face aux interdictions climatiques de 2028 et 2034.
+- **Super-Déficit Foncier :** Les travaux pilotés par la Foncière AGR permettent d'optimiser fiscalement l'investissement via le déficit foncier renforcé à **21 400 € par an** jusqu'en 2027.
 
 ## 3. Dispositif Jeanbrun 2026 : L'atout fiscal à Paris
 
 - **L'amortissement puissant :** Déduction de 3,5 % à 5,5 % de la valeur du bâti chaque année, permettant souvent d'atteindre **0 € d'impôt** sur les loyers pendant les 10 premières années.
-- **Pas de zonage :** Contrairement au Pinel, le dispositif s'applique partout, permettant à la Foncière Valora de sélectionner des immeubles parisiens basés sur la qualité du quartier plutôt que sur une contrainte administrative.
+- **Pas de zonage :** Contrairement au Pinel, le dispositif s'applique partout, permettant à la Foncière AGR de sélectionner des immeubles parisiens basés sur la qualité du quartier plutôt que sur une contrainte administrative.
 
-## 4. Pourquoi choisir la Foncière Valora pour investir à Paris ?
+## 4. Pourquoi choisir la Foncière AGR pour investir à Paris ?
 
-| Avantages | SCPI Traditionnelle | Foncière Valora |
+| Avantages | SCPI Traditionnelle | Foncière AGR |
 |---|---|---|
 | Frais d'entrée | 8 à 12 % | **0 € (100 % investi dès J1)** |
 | Performance cible | 3,5 à 4,5 % | **TRI > 10 % net** |
 | Rénovation énergétique | Ponctuelle | **Systématique (BBC)** |
 | Fiscalité | Impôt sur le revenu | **Éligible PEA-PME (Exonération IR)** |
 
-La Foncière Valora garantit un alignement total des intérêts : la direction n'est rémunérée qu'après avoir versé un rendement prioritaire (hurdle) de **6,5 % par an** aux associés.
+La Foncière AGR garantit un alignement total des intérêts : la direction n'est rémunérée qu'après avoir versé un rendement prioritaire (hurdle) de **6,5 % par an** aux associés.
 
-## Conclusion : Bâtir le Paris de demain avec la Foncière Valora
+## Conclusion : Bâtir le Paris de demain avec la Foncière AGR
 
-En 2026, l'immobilier parisien demande une expertise technique et fiscale pointue. En alliant une stratégie de rénovation BBC radicale, un sourcing exclusif et une fiscalité optimisée (PEA-PME), la Foncière Valora transforme les contraintes énergétiques en un puissant moteur de capitalisation.
+En 2026, l'immobilier parisien demande une expertise technique et fiscale pointue. En alliant une stratégie de rénovation BBC radicale, un sourcing exclusif et une fiscalité optimisée (PEA-PME), la Foncière AGR transforme les contraintes énergétiques en un puissant moteur de capitalisation.
 
 *Contactez nos experts pour découvrir nos projets en cours.*
       `
     },
     {
       id: 12,
-      title: "Investir à Vichy en 2026 : Le Guide de la Foncière Valora pour transformer le patrimoine thermal en actif de haute performance",
+      title: "Investir à Vichy en 2026 : Le Guide de la Foncière AGR pour transformer le patrimoine thermal en actif de haute performance",
       slug: "investir-vichy-2026-guide-fonciere-valora",
-      excerpt: "Depuis son inscription à l'UNESCO, Vichy offre des rendements locatifs bruts dépassant 9 %. La Foncière Valora analyse les quartiers, la rénovation BBC et les opportunités de cette pépite du marché résidentiel 2026.",
+      excerpt: "Depuis son inscription à l'UNESCO, Vichy offre des rendements locatifs bruts dépassant 9 %. La Foncière AGR analyse les quartiers, la rénovation BBC et les opportunités de cette pépite du marché résidentiel 2026.",
       category: "Marché",
-      author: "La Foncière Valora",
+      author: "La Foncière AGR",
       date: "17 Mars 2026",
       readTime: "8 min",
       image: "https://images.unsplash.com/photo-1570168007204-dfb528c6958f?w=800&q=80",
       content: `
-# Investir à Vichy en 2026 : Le Guide de la Foncière Valora pour transformer le patrimoine thermal en actif de haute performance
+# Investir à Vichy en 2026 : Le Guide de la Foncière AGR pour transformer le patrimoine thermal en actif de haute performance
 
-Depuis son inscription au patrimoine mondial de l'UNESCO en 2021, Vichy a opéré une métamorphose spectaculaire. En 2026, la « Reine des Villes d'Eaux » n'est plus seulement une destination thermale de premier plan ; elle est devenue un moteur de rendement exceptionnel pour les investisseurs avisés. Pour la Foncière Valora, Vichy représente l'équilibre parfait entre une valorisation patrimoniale sécurisée et une **rentabilité locative brute dépassant souvent les 9 %**.
+Depuis son inscription au patrimoine mondial de l'UNESCO en 2021, Vichy a opéré une métamorphose spectaculaire. En 2026, la « Reine des Villes d'Eaux » n'est plus seulement une destination thermale de premier plan ; elle est devenue un moteur de rendement exceptionnel pour les investisseurs avisés. Pour la Foncière AGR, Vichy représente l'équilibre parfait entre une valorisation patrimoniale sécurisée et une **rentabilité locative brute dépassant souvent les 9 %**.
 
 ## 1. État des lieux du marché vichyssois au premier semestre 2026
 
-Au 1er mars 2026, le prix moyen au m² à Vichy s'établit autour de **1 930 €**, tous types de biens confondus. Si les prix ont progressé de +32 % sur les cinq dernières années, la Foncière Valora note que Vichy reste l'une des villes les plus abordables de France pour une commune de cette strate.
+Au 1er mars 2026, le prix moyen au m² à Vichy s'établit autour de **1 930 €**, tous types de biens confondus. Si les prix ont progressé de +32 % sur les cinq dernières années, la Foncière AGR note que Vichy reste l'une des villes les plus abordables de France pour une commune de cette strate.
 
-### La dynamique des quartiers analysée par la Foncière Valora
+### La dynamique des quartiers analysée par la Foncière AGR
 
-- **Thermal-Vieux Vichy :** Le secteur le plus prestigieux où le prix des appartements rénovés atteint 2 378 €/m². La Foncière Valora y cible des micro-surfaces pour la location saisonnière et étudiante.
-- **Quartier Jeanne d'Arc - Stade :** Un secteur en pleine expansion. La Foncière Valora identifie ici des immeubles de rapport offrant un prix attractif de 1 579 €/m².
+- **Thermal-Vieux Vichy :** Le secteur le plus prestigieux où le prix des appartements rénovés atteint 2 378 €/m². La Foncière AGR y cible des micro-surfaces pour la location saisonnière et étudiante.
+- **Quartier Jeanne d'Arc - Stade :** Un secteur en pleine expansion. La Foncière AGR identifie ici des immeubles de rapport offrant un prix attractif de 1 579 €/m².
 - **Quartier des Ailes :** Zone prometteuse au nord-ouest, bénéficiant d'un plan d'investissement de 15 millions d'euros pour sa transformation urbaine.
 
-## 2. Le Modèle Valora : La rénovation BBC au service du rendement
+## 2. Le Modèle AGR : La rénovation BBC au service du rendement
 
-La mission de la Foncière Valora consiste à acquérir des actifs avec une décote de −10 % à −15 % pour les transformer en logements de **classe DPE A ou B**.
+La mission de la Foncière AGR consiste à acquérir des actifs avec une décote de −10 % à −15 % pour les transformer en logements de **classe DPE A ou B**.
 
 - **Une "Valeur Verte" immédiate :** Une revalorisation du patrimoine de +10 % à +15 % dès la livraison des travaux.
 - **Une attractivité locative record :** Taux d'occupation cible supérieur à **98 %** sur ses actifs vichyssois.
-- **Optimisation DPE :** La Foncière Valora tire profit du nouveau coefficient de conversion de l'électricité (passé à 1,9).
+- **Optimisation DPE :** La Foncière AGR tire profit du nouveau coefficient de conversion de l'électricité (passé à 1,9).
 
-## 3. Ingénierie Financière : Pourquoi la Foncière Valora surclasse les SCPI à Vichy ?
+## 3. Ingénierie Financière : Pourquoi la Foncière AGR surclasse les SCPI à Vichy ?
 
-| Critères | SCPI de Rendement | Foncière Valora |
+| Critères | SCPI de Rendement | Foncière AGR |
 |---|---|---|
 | Frais d'entrée | 8 à 12 % | **0 € (100 % investi dès J1)** |
 | Rendement brut cible | 4 à 5 % | **> 9 % (Marché Vichyssois)** |
@@ -849,9 +849,9 @@ La mission de la Foncière Valora consiste à acquérir des actifs avec une déc
 ## 4. Stratégie 2026 : Levier Jeanbrun et Agglomération "AGIR 2035"
 
 - **Le Dispositif Jeanbrun :** Permet de déduire un amortissement comptable (jusqu'à 12 000 €/an) des revenus locatifs. Sans zonage restrictif, idéal pour les villes moyennes dynamiques comme Vichy.
-- **Le Projet AGIR 2035 :** La feuille de route de Vichy Communauté prévoit 190 opérations de modernisation. La Foncière Valora anticipe une hausse continue de la demande pour les logements qualitatifs.
+- **Le Projet AGIR 2035 :** La feuille de route de Vichy Communauté prévoit 190 opérations de modernisation. La Foncière AGR anticipe une hausse continue de la demande pour les logements qualitatifs.
 
-## 5. L'Équipe Valora : 18 ans d'ancrage territorial
+## 5. L'Équipe AGR : 18 ans d'ancrage territorial
 
 - **Ayoub Jaziri :** Pilote la stratégie de financement optimisée à 80 % LTC.
 - **Sofhian Naili :** Expert du sourcing "Off-Market" via un réseau de 45 agents partenaires.
@@ -859,72 +859,72 @@ La mission de la Foncière Valora consiste à acquérir des actifs avec une déc
 
 ## Conclusion
 
-Vichy est la pépite du marché résidentiel de 2026. En combinant un prix d'entrée bas, une tension locative forte et l'expertise technique de la Foncière Valora, vous bâtissez un patrimoine immobilier à haute valeur ajoutée.
+Vichy est la pépite du marché résidentiel de 2026. En combinant un prix d'entrée bas, une tension locative forte et l'expertise technique de la Foncière AGR, vous bâtissez un patrimoine immobilier à haute valeur ajoutée.
 
-Devenez associé de la Foncière Valora. Le ticket d'entrée est fixé à **10 000 €** pour les premiers investisseurs.
+Devenez associé de la Foncière AGR. Le ticket d'entrée est fixé à **10 000 €** pour les premiers investisseurs.
 
 *Contactez notre équipe pour découvrir nos opportunités actuelles à Vichy.*
       `
     },
     {
       id: 11,
-      title: "Marché Immobilier Bordeaux 2026 : L'Analyse Détaillée et Stratégique de la Foncière Valora",
+      title: "Marché Immobilier Bordeaux 2026 : L'Analyse Détaillée et Stratégique de la Foncière AGR",
       slug: "marche-immobilier-bordeaux-2026-analyse-fonciere-valora",
-      excerpt: "Prix, quartiers, méthode BBC, dispositif Jeanbrun... La Foncière Valora décrypte le marché bordelais et explique pourquoi Bordeaux reste sa zone d'investissement prioritaire en 2026.",
+      excerpt: "Prix, quartiers, méthode BBC, dispositif Jeanbrun... La Foncière AGR décrypte le marché bordelais et explique pourquoi Bordeaux reste sa zone d'investissement prioritaire en 2026.",
       category: "Marché",
-      author: "La Foncière Valora",
+      author: "La Foncière AGR",
       date: "17 Mars 2026",
       readTime: "8 min",
       image: "https://images.unsplash.com/photo-1564501049412-61c2a3083791?w=800&q=80",
       content: `
-# Marché Immobilier Bordeaux 2026 : L'Analyse Détaillée et Stratégique de la Foncière Valora
+# Marché Immobilier Bordeaux 2026 : L'Analyse Détaillée et Stratégique de la Foncière AGR
 
-Après une décennie de hausse ininterrompue et un rééquilibrage salutaire en 2024-2025, le marché immobilier bordelais entre en 2026 dans une phase de fluidité retrouvée. Pour la Foncière Valora, Bordeaux n'est pas seulement une ville dynamique, c'est un **laboratoire de création de valeur** où l'ancien dégradé devient l'actif financier de demain.
+Après une décennie de hausse ininterrompue et un rééquilibrage salutaire en 2024-2025, le marché immobilier bordelais entre en 2026 dans une phase de fluidité retrouvée. Pour la Foncière AGR, Bordeaux n'est pas seulement une ville dynamique, c'est un **laboratoire de création de valeur** où l'ancien dégradé devient l'actif financier de demain.
 
-## 1. Analyse des Prix et Dynamique des Quartiers par la Foncière Valora
+## 1. Analyse des Prix et Dynamique des Quartiers par la Foncière AGR
 
-Au premier semestre 2026, le prix médian des appartements anciens à Bordeaux se stabilise à **4 240 €/m²**, tandis que les maisons anciennes affichent un prix médian de 345 000 €. Toutefois, la Foncière Valora identifie des disparités fortes qui constituent des opportunités de rendement brut supérieur à **9 %** :
+Au premier semestre 2026, le prix médian des appartements anciens à Bordeaux se stabilise à **4 240 €/m²**, tandis que les maisons anciennes affichent un prix médian de 345 000 €. Toutefois, la Foncière AGR identifie des disparités fortes qui constituent des opportunités de rendement brut supérieur à **9 %** :
 
-- **Bordeaux Bastide :** Le quartier privilégié par la Foncière Valora pour son équilibre prix/loyer. Un T2 neuf ou lourdement rénové de 47 m² s'y acquiert autour de 233 000 € pour un loyer cible de 890 € hors charges (rentabilité brute de 4,5 % avant optimisation fiscale).
-- **Cenon et Lormont :** Ces communes, intégrées au réseau de tramway et bientôt au RER Métropolitain, permettent à la Foncière Valora d'acquérir des immeubles de rapport avec une décote de −10 % à −15 % par rapport à l'hyper-centre.
-- **Secteur Gare Saint-Jean :** Un emplacement stratégique pour capter l'effet du Grand Projet Sud-Ouest (GPSO). Avec la future LGV plaçant Toulouse à 1h05 de Bordeaux, la Foncière Valora anticipe une hausse de la demande pour les cadres en mobilité.
+- **Bordeaux Bastide :** Le quartier privilégié par la Foncière AGR pour son équilibre prix/loyer. Un T2 neuf ou lourdement rénové de 47 m² s'y acquiert autour de 233 000 € pour un loyer cible de 890 € hors charges (rentabilité brute de 4,5 % avant optimisation fiscale).
+- **Cenon et Lormont :** Ces communes, intégrées au réseau de tramway et bientôt au RER Métropolitain, permettent à la Foncière AGR d'acquérir des immeubles de rapport avec une décote de −10 % à −15 % par rapport à l'hyper-centre.
+- **Secteur Gare Saint-Jean :** Un emplacement stratégique pour capter l'effet du Grand Projet Sud-Ouest (GPSO). Avec la future LGV plaçant Toulouse à 1h05 de Bordeaux, la Foncière AGR anticipe une hausse de la demande pour les cadres en mobilité.
 
-## 2. La Méthode Valora : Transformer les Passoires Thermiques en Actifs BBC
+## 2. La Méthode AGR : Transformer les Passoires Thermiques en Actifs BBC
 
-La mission de la Foncière Valora repose sur une revalorisation technique radicale. En France, environ 5 millions de logements nécessitent une rénovation énergétique. À Bordeaux, la Foncière Valora cible les immeubles en pierre classés D, E ou F pour les porter au niveau **DPE A ou B (BBC)**.
+La mission de la Foncière AGR repose sur une revalorisation technique radicale. En France, environ 5 millions de logements nécessitent une rénovation énergétique. À Bordeaux, la Foncière AGR cible les immeubles en pierre classés D, E ou F pour les porter au niveau **DPE A ou B (BBC)**.
 
-### L'avantage technique de la Foncière Valora
+### L'avantage technique de la Foncière AGR
 
-Grâce à un réseau intégré de 30 entreprises de BTP partenaires, la Foncière Valora pilote des chantiers complexes (isolation par l'intérieur, pompes à chaleur, menuiseries haute performance) qui permettent :
+Grâce à un réseau intégré de 30 entreprises de BTP partenaires, la Foncière AGR pilote des chantiers complexes (isolation par l'intérieur, pompes à chaleur, menuiseries haute performance) qui permettent :
 
 - **L'extraction de la "Valeur Verte" :** Une appréciation immédiate du patrimoine de +10 % à +15 % après travaux.
-- **L'optimisation du DPE Électrique :** La Foncière Valora profite du nouveau coefficient de conversion de l'électricité (passé de 2,3 à 1,9 au 1er janvier 2026), facilitant la sortie du statut de passoire thermique pour ses actifs.
+- **L'optimisation du DPE Électrique :** La Foncière AGR profite du nouveau coefficient de conversion de l'électricité (passé de 2,3 à 1,9 au 1er janvier 2026), facilitant la sortie du statut de passoire thermique pour ses actifs.
 
 ## 3. Ingénierie Financière et Dispositif Jeanbrun 2026
 
-Investir avec la Foncière Valora, c'est bénéficier d'un effet de levier maximal. En 2026, les taux immobiliers se sont stabilisés autour de **3,25 % sur 20 ans**.
+Investir avec la Foncière AGR, c'est bénéficier d'un effet de levier maximal. En 2026, les taux immobiliers se sont stabilisés autour de **3,25 % sur 20 ans**.
 
-### Le montage type de la Foncière Valora à Bordeaux
+### Le montage type de la Foncière AGR à Bordeaux
 
-La Foncière Valora sécurise des financements à **80 % LTC** (Loan-To-Cost), incluant le prix du bien et les travaux de rénovation BBC. Pour maximiser la performance nette, la Foncière Valora utilise le dispositif Jeanbrun (Relance Logement) :
+La Foncière AGR sécurise des financements à **80 % LTC** (Loan-To-Cost), incluant le prix du bien et les travaux de rénovation BBC. Pour maximiser la performance nette, la Foncière AGR utilise le dispositif Jeanbrun (Relance Logement) :
 
 - **Amortissement puissant :** Déduction de 3,5 % à 5,5 % de la valeur du bâti (80 % du prix) chaque année.
-- **Super-Déficit Foncier :** En tant que spécialiste de la rénovation, la Foncière Valora permet d'imputer jusqu'à **21 400 €** de déficit foncier sur le revenu global des associés (dispositif renforcé pour la rénovation énergétique jusqu'en 2027).
+- **Super-Déficit Foncier :** En tant que spécialiste de la rénovation, la Foncière AGR permet d'imputer jusqu'à **21 400 €** de déficit foncier sur le revenu global des associés (dispositif renforcé pour la rénovation énergétique jusqu'en 2027).
 
-## 4. Pourquoi choisir la Foncière Valora plutôt qu'une SCPI ?
+## 4. Pourquoi choisir la Foncière AGR plutôt qu'une SCPI ?
 
-| Caractéristique | SCPI Traditionnelle | Foncière Valora |
+| Caractéristique | SCPI Traditionnelle | Foncière AGR |
 |---|---|---|
 | Frais d'entrée | 8 à 12 % | **0 € (100 % investi J1)** |
 | Frais de gestion fixes | 10 à 15 % | **0 € (Uniquement au succès)** |
 | Gouvernance | Passive | **Participative (Comité Opérationnel)** |
 | Fiscalité | Impôt sur le revenu | **Éligible PEA-PME (0 % IR après 5 ans)** |
 
-La direction de la Foncière Valora ne perçoit sa rémunération (carried interest) qu'après avoir versé un rendement prioritaire (hurdle) de **6,5 % par an** à ses associés, garantissant un alignement total des intérêts.
+La direction de la Foncière AGR ne perçoit sa rémunération (carried interest) qu'après avoir versé un rendement prioritaire (hurdle) de **6,5 % par an** à ses associés, garantissant un alignement total des intérêts.
 
 ## 5. L'Équipe Fondatrice : 18 ans d'Expertise Immobilière
 
-La solidité de la Foncière Valora repose sur l'expérience de ses dirigeants, qui gèrent déjà un patrimoine de **3,7 millions d'euros** au sein du Groupe Auvergne et Patrimoine :
+La solidité de la Foncière AGR repose sur l'expérience de ses dirigeants, qui gèrent déjà un patrimoine de **3,7 millions d'euros** au sein du Groupe Auvergne et Patrimoine :
 
 - **Ayoub Jaziri :** Expert en stratégie d'acquisition et financement, ancien chef de projet en promotion immobilière à Bordeaux.
 - **Sofhian Naili :** Spécialiste du sourcing "Off-Market" via un réseau de 45 agents partenaires.
@@ -932,37 +932,37 @@ La solidité de la Foncière Valora repose sur l'expérience de ses dirigeants, 
 
 ## Conclusion
 
-Bordeaux reste la valeur refuge de 2026. En alliant une expertise technique BBC, un sourcing exclusif et un cadre fiscal PEA-PME, la Foncière Valora offre à ses associés un **TRI cible supérieur à 10 % net**.
+Bordeaux reste la valeur refuge de 2026. En alliant une expertise technique BBC, un sourcing exclusif et un cadre fiscal PEA-PME, la Foncière AGR offre à ses associés un **TRI cible supérieur à 10 % net**.
 
-Rejoignez la Foncière Valora pour transformer le paysage résidentiel bordelais.
+Rejoignez la Foncière AGR pour transformer le paysage résidentiel bordelais.
 
 *Contactez notre équipe pour découvrir nos prochaines opportunités d'investissement à Bordeaux.*
       `
     },
     {
       id: 10,
-      title: "Pourquoi investir dans une foncière résidentielle comme la Foncière Valora en 2026 ?",
+      title: "Pourquoi investir dans une foncière résidentielle comme la Foncière AGR en 2026 ?",
       slug: "pourquoi-investir-fonciere-residentielle-valora-2026",
-      excerpt: "SCPI, gestion en direct ou foncière résidentielle ? Découvrez pourquoi la Foncière Valora s'impose en 2026 comme le véhicule d'investissement immobilier le plus performant : 0 frais d'entrée, BBC systématique et éligibilité PEA-PME.",
+      excerpt: "SCPI, gestion en direct ou foncière résidentielle ? Découvrez pourquoi la Foncière AGR s'impose en 2026 comme le véhicule d'investissement immobilier le plus performant : 0 frais d'entrée, BBC systématique et éligibilité PEA-PME.",
       category: "Investissement",
-      author: "La Foncière Valora",
+      author: "La Foncière AGR",
       date: "17 Mars 2026",
       readTime: "7 min",
       image: "https://images.unsplash.com/photo-1560184897-ae75f418493e?w=800&q=80",
       content: `
-# Pourquoi investir dans une foncière résidentielle comme la Foncière Valora en 2026 ?
+# Pourquoi investir dans une foncière résidentielle comme la Foncière AGR en 2026 ?
 
-Dans un marché immobilier marqué par le durcissement des normes environnementales et la fin du dispositif Pinel, le choix du véhicule d'investissement est devenu déterminant. Si les SCPI ont longtemps dominé le paysage de la "pierre-papier", l'année 2026 consacre l'essor de la foncière résidentielle spécialisée. La Foncière Valora s'impose aujourd'hui comme le modèle de référence pour conjuguer performance financière, impact environnemental (BBC) et optimisation fiscale.
+Dans un marché immobilier marqué par le durcissement des normes environnementales et la fin du dispositif Pinel, le choix du véhicule d'investissement est devenu déterminant. Si les SCPI ont longtemps dominé le paysage de la "pierre-papier", l'année 2026 consacre l'essor de la foncière résidentielle spécialisée. La Foncière AGR s'impose aujourd'hui comme le modèle de référence pour conjuguer performance financière, impact environnemental (BBC) et optimisation fiscale.
 
-## 1. Qu'est-ce qu'une foncière patrimoniale ? La vision de la Foncière Valora
+## 1. Qu'est-ce qu'une foncière patrimoniale ? La vision de la Foncière AGR
 
-Une foncière, à la différence d'une agence ou d'un promoteur, est une société qui possède, gère et valorise un parc immobilier sur le long terme. Pour la Foncière Valora, cela signifie acquérir des immeubles entiers à fort potentiel, souvent dégradés (passoires thermiques D, E, F ou G), pour les transformer en actifs de haute performance énergétique (DPE A ou B).
+Une foncière, à la différence d'une agence ou d'un promoteur, est une société qui possède, gère et valorise un parc immobilier sur le long terme. Pour la Foncière AGR, cela signifie acquérir des immeubles entiers à fort potentiel, souvent dégradés (passoires thermiques D, E, F ou G), pour les transformer en actifs de haute performance énergétique (DPE A ou B).
 
-Contrairement aux foncières de bureaux, la Foncière Valora investit exclusivement dans le **résidentiel en zones tendues**. Ce choix garantit une résilience maximale : la demande de logements reste structurellement supérieure à l'offre à Bordeaux, Lyon, Vichy ou Clermont-Ferrand, assurant à la Foncière Valora un taux d'occupation cible supérieur à **98 %**.
+Contrairement aux foncières de bureaux, la Foncière AGR investit exclusivement dans le **résidentiel en zones tendues**. Ce choix garantit une résilience maximale : la demande de logements reste structurellement supérieure à l'offre à Bordeaux, Lyon, Vichy ou Clermont-Ferrand, assurant à la Foncière AGR un taux d'occupation cible supérieur à **98 %**.
 
-## 2. Comparatif 2026 : SCPI vs Gestion en Direct vs Foncière Valora
+## 2. Comparatif 2026 : SCPI vs Gestion en Direct vs Foncière AGR
 
-| Critères | SCPI Classiques | Gestion en Direct | Foncière Valora |
+| Critères | SCPI Classiques | Gestion en Direct | Foncière AGR |
 |---|---|---|---|
 | Frais d'entrée | 8 à 12 % | Frais de notaire (8 %) | **0 € — 100 % investi** |
 | Frais de gestion | 10 à 15 % / loyers | Temps & charge mentale | **0 € de frais fixes** |
@@ -970,77 +970,77 @@ Contrairement aux foncières de bureaux, la Foncière Valora investit exclusivem
 | Rénovation BBC | Rare / Partielle | Complexe & coûteuse | **Systématique (expertise BTP)** |
 | Fiscalité | Impôt sur le revenu | Revenus fonciers (lourds) | **Éligible PEA-PME (Exonération)** |
 
-La force de la Foncière Valora réside dans son **alignement total d'intérêts** : la direction ne perçoit de rémunération (carried interest) qu'une fois que les investisseurs ont récupéré leur capital majoré d'un rendement prioritaire de **6,5 % par an**.
+La force de la Foncière AGR réside dans son **alignement total d'intérêts** : la direction ne perçoit de rémunération (carried interest) qu'une fois que les investisseurs ont récupéré leur capital majoré d'un rendement prioritaire de **6,5 % par an**.
 
-## 3. La création de valeur par la rénovation BBC : L'expertise Valora
+## 3. La création de valeur par la rénovation BBC : L'expertise AGR
 
-En 2026, la valeur d'un actif immobilier est intrinsèquement liée à son étiquette énergétique. La Foncière Valora a fait de la rénovation thermique son moteur de performance.
+En 2026, la valeur d'un actif immobilier est intrinsèquement liée à son étiquette énergétique. La Foncière AGR a fait de la rénovation thermique son moteur de performance.
 
-- **Extraction de la "Valeur Verte" :** En transformant une passoire thermique en logement BBC, la Foncière Valora sécurise une plus-value latente de 10 à 15 % dès la fin des travaux.
-- **Financement optimisé :** Grâce à un réseau de 30 entreprises de BTP partenaires, la Foncière Valora maîtrise les coûts de réhabilitation, permettant de viser un rendement brut supérieur à **9 %** sur chaque opération.
+- **Extraction de la "Valeur Verte" :** En transformant une passoire thermique en logement BBC, la Foncière AGR sécurise une plus-value latente de 10 à 15 % dès la fin des travaux.
+- **Financement optimisé :** Grâce à un réseau de 30 entreprises de BTP partenaires, la Foncière AGR maîtrise les coûts de réhabilitation, permettant de viser un rendement brut supérieur à **9 %** sur chaque opération.
 
 ## 4. Un cadre fiscal privilégié en 2026 : Le PEA-PME
 
-Investir dans la Foncière Valora, c'est aussi bénéficier d'une enveloppe fiscale d'exception. Les actions de la Foncière Valora sont **éligibles au PEA-PME**.
+Investir dans la Foncière AGR, c'est aussi bénéficier d'une enveloppe fiscale d'exception. Les actions de la Foncière AGR sont **éligibles au PEA-PME**.
 
-Pour un investisseur, cela signifie qu'après 5 ans de détention, les gains capitalisés et les plus-values réalisées par la Foncière Valora sont **exonérés d'impôt sur le revenu (12,8 %)**, seuls les prélèvements sociaux de 17,2 % restant dus. C'est un levier de rentabilité nette imbattable par rapport à la détention d'immobilier en nom propre.
+Pour un investisseur, cela signifie qu'après 5 ans de détention, les gains capitalisés et les plus-values réalisées par la Foncière AGR sont **exonérés d'impôt sur le revenu (12,8 %)**, seuls les prélèvements sociaux de 17,2 % restant dus. C'est un levier de rentabilité nette imbattable par rapport à la détention d'immobilier en nom propre.
 
-## 5. Pourquoi la Foncière Valora est le véhicule idéal pour 2026 ?
+## 5. Pourquoi la Foncière AGR est le véhicule idéal pour 2026 ?
 
-Le marché actuel ne pardonne plus l'amateurisme. La gestion d'une rénovation BBC, le respect du dispositif Jeanbrun et l'optimisation des flux financiers demandent une ingénierie déléguée que seule une structure comme la Foncière Valora peut offrir.
+Le marché actuel ne pardonne plus l'amateurisme. La gestion d'une rénovation BBC, le respect du dispositif Jeanbrun et l'optimisation des flux financiers demandent une ingénierie déléguée que seule une structure comme la Foncière AGR peut offrir.
 
-- **Sourcing Off-Market :** La Foncière Valora accède à des immeubles avec une décote de −10 à −15 % par rapport au prix du marché grâce à son réseau de 45 agents partenaires.
-- **Mutualisation des risques :** En devenant associé de la Foncière Valora, vous n'êtes pas exposé à un seul locataire mais à un portefeuille multi-actifs diversifié.
+- **Sourcing Off-Market :** La Foncière AGR accède à des immeubles avec une décote de −10 à −15 % par rapport au prix du marché grâce à son réseau de 45 agents partenaires.
+- **Mutualisation des risques :** En devenant associé de la Foncière AGR, vous n'êtes pas exposé à un seul locataire mais à un portefeuille multi-actifs diversifié.
 
 ## Conclusion
 
-La Foncière Valora ne se contente pas d'être une société immobilière ; elle est un **outil de transformation urbaine et de capitalisation performant**. Pour bâtir un patrimoine résilient en 2026, rejoignez la Foncière Valora.
+La Foncière AGR ne se contente pas d'être une société immobilière ; elle est un **outil de transformation urbaine et de capitalisation performant**. Pour bâtir un patrimoine résilient en 2026, rejoignez la Foncière AGR.
 
 *Contactez notre équipe pour découvrir nos prochaines opportunités d'investissement.*
       `
     },
     {
       id: 9,
-      title: "Investissement Immobilier 2026 : Analyses, Dispositifs et Opportunités avec la Foncière Valora",
+      title: "Investissement Immobilier 2026 : Analyses, Dispositifs et Opportunités avec la Foncière AGR",
       slug: "investissement-immobilier-2026-analyses-dispositifs-opportunites-fonciere-valora",
-      excerpt: "Marché résidentiel, rénovation BBC, dispositif Jeanbrun, structuration PEA-PME... La Foncière Valora décrypte les opportunités et stratégies d'investissement immobilier pour 2026.",
+      excerpt: "Marché résidentiel, rénovation BBC, dispositif Jeanbrun, structuration PEA-PME... La Foncière AGR décrypte les opportunités et stratégies d'investissement immobilier pour 2026.",
       category: "Investissement",
-      author: "La Foncière Valora",
+      author: "La Foncière AGR",
       date: "17 Mars 2026",
       readTime: "10 min",
       image: "https://images.unsplash.com/photo-1486325212027-8081e485255e?w=800&q=80",
       content: `
-# Investissement Immobilier 2026 : Analyses, Dispositifs et Opportunités avec la Foncière Valora
+# Investissement Immobilier 2026 : Analyses, Dispositifs et Opportunités avec la Foncière AGR
 
-L'année 2026 marque l'entrée dans une ère de maturité pour le marché immobilier français. Après une période de rééquilibrage, les prix se stabilisent et les conditions de financement retrouvent une fluidité bienvenue pour les investisseurs avertis. Pour la Foncière Valora, ce contexte est idéal pour bâtir un patrimoine résidentiel résilient, en s'appuyant sur une stratégie éprouvée d'acquisition sélective et de revalorisation technique.
+L'année 2026 marque l'entrée dans une ère de maturité pour le marché immobilier français. Après une période de rééquilibrage, les prix se stabilisent et les conditions de financement retrouvent une fluidité bienvenue pour les investisseurs avertis. Pour la Foncière AGR, ce contexte est idéal pour bâtir un patrimoine résidentiel résilient, en s'appuyant sur une stratégie éprouvée d'acquisition sélective et de revalorisation technique.
 
-## 1. Le Marché Résidentiel en 2026 : L'Analyse de la Foncière Valora
+## 1. Le Marché Résidentiel en 2026 : L'Analyse de la Foncière AGR
 
-Le marché résidentiel français en 2026 est caractérisé par une sélectivité accrue. La Foncière Valora observe que la performance énergétique est devenue le principal vecteur de création de "valeur verte". Avec environ 5 millions de logements à rénover en France, les opportunités de revalorisation sont massives pour les acteurs maîtrisant l'ingénierie technique.
+Le marché résidentiel français en 2026 est caractérisé par une sélectivité accrue. La Foncière AGR observe que la performance énergétique est devenue le principal vecteur de création de "valeur verte". Avec environ 5 millions de logements à rénover en France, les opportunités de revalorisation sont massives pour les acteurs maîtrisant l'ingénierie technique.
 
-### Indicateurs de Financement 2026 (Moyennes Foncière Valora)
+### Indicateurs de Financement 2026 (Moyennes Foncière AGR)
 
 - **Taux sur 15 ans :** 3,11 % à 3,15 %
 - **Taux sur 20 ans :** 3,23 % à 3,25 %
 - **Taux d'usure (20 ans +) :** 5,13 %
 
-La Foncière Valora souligne que l'effet de levier du crédit, avec un financement optimisé à **80 % LTC** (Loan-To-Cost), permet de démultiplier la rentabilité. Pour un bien dégageant 9 % de rendement brut avec un emprunt à 3,5 %, la capitalisation est accélérée par l'amortissement du capital.
+La Foncière AGR souligne que l'effet de levier du crédit, avec un financement optimisé à **80 % LTC** (Loan-To-Cost), permet de démultiplier la rentabilité. Pour un bien dégageant 9 % de rendement brut avec un emprunt à 3,5 %, la capitalisation est accélérée par l'amortissement du capital.
 
-## 2. Rénovation BBC : Le Cœur du Modèle Foncière Valora
+## 2. Rénovation BBC : Le Cœur du Modèle Foncière AGR
 
-La mission centrale de la Foncière Valora est d'acquérir des immeubles à fort potentiel en zones tendues (DPE D/E/F) pour les transformer systématiquement en actifs Bâtiment Basse Consommation (BBC), visant un **DPE A ou B**.
+La mission centrale de la Foncière AGR est d'acquérir des immeubles à fort potentiel en zones tendues (DPE D/E/F) pour les transformer systématiquement en actifs Bâtiment Basse Consommation (BBC), visant un **DPE A ou B**.
 
-### Les Avantages de la Stratégie BBC Valora
+### Les Avantages de la Stratégie BBC AGR
 
 - **Valorisation Patrimoniale :** Une plus-value latente de 10 à 15 % est sécurisée dès la livraison des travaux de rénovation énergétique.
-- **Attractivité Locative :** Les locataires privilégient les logements à faibles charges énergétiques, garantissant à la Foncière Valora un taux d'occupation cible supérieur à **98 %**.
-- **Conformité Réglementaire :** Depuis l'interdiction de location des passoires thermiques (G), la stratégie de la Foncière Valora sécurise la pérennité du parc immobilier sur le long terme.
+- **Attractivité Locative :** Les locataires privilégient les logements à faibles charges énergétiques, garantissant à la Foncière AGR un taux d'occupation cible supérieur à **98 %**.
+- **Conformité Réglementaire :** Depuis l'interdiction de location des passoires thermiques (G), la stratégie de la Foncière AGR sécurise la pérennité du parc immobilier sur le long terme.
 
 ## 3. Le Dispositif Jeanbrun : La Révolution de l'Amortissement
 
-Pour remplacer le Pinel, le gouvernement a instauré en 2026 le dispositif Jeanbrun (article 47 de la Loi de Finances 2026). La Foncière Valora considère ce mécanisme comme une avancée majeure pour l'immobilier résidentiel.
+Pour remplacer le Pinel, le gouvernement a instauré en 2026 le dispositif Jeanbrun (article 47 de la Loi de Finances 2026). La Foncière AGR considère ce mécanisme comme une avancée majeure pour l'immobilier résidentiel.
 
-### Mécanisme de l'Amortissement selon la Foncière Valora
+### Mécanisme de l'Amortissement selon la Foncière AGR
 
 Le propriétaire peut déduire chaque année une fraction de la valeur du bâti (80 % du prix d'acquisition) de ses revenus fonciers :
 
@@ -1048,19 +1048,19 @@ Le propriétaire peut déduire chaque année une fraction de la valeur du bâti 
 - **Loyer social :** Amortissement de 4,5 % par an (plafond de 10 000 €)
 - **Loyer très social :** Amortissement de 5,5 % par an (plafond de 12 000 €)
 
-La Foncière Valora précise que ce dispositif, applicable au neuf comme à l'ancien rénové (si travaux ≥ 30 %), permet souvent d'atteindre une **imposition nulle** sur les revenus locatifs pendant les premières années.
+La Foncière AGR précise que ce dispositif, applicable au neuf comme à l'ancien rénové (si travaux ≥ 30 %), permet souvent d'atteindre une **imposition nulle** sur les revenus locatifs pendant les premières années.
 
-## 4. Structuration : Pourquoi choisir le modèle Foncière Valora ?
+## 4. Structuration : Pourquoi choisir le modèle Foncière AGR ?
 
-Contrairement aux SCPI traditionnelles qui imposent des frais d'entrée lourds (8 à 12 %), la Foncière Valora propose un modèle **sans frais d'entrée** : 100 % de votre apport est investi dans l'actif dès le premier jour.
+Contrairement aux SCPI traditionnelles qui imposent des frais d'entrée lourds (8 à 12 %), la Foncière AGR propose un modèle **sans frais d'entrée** : 100 % de votre apport est investi dans l'actif dès le premier jour.
 
 - **Performance Alignée :** La rémunération de la direction est uniquement indexée sur la surperformance au-delà d'un rendement prioritaire (hurdle) de **6,5 % par an**.
-- **Optimisation PEA-PME :** Les actions de la Foncière Valora sont éligibles au PEA-PME, permettant une exonération d'impôt sur le revenu (12,8 %) sur les gains capitalisés après 5 ans.
+- **Optimisation PEA-PME :** Les actions de la Foncière AGR sont éligibles au PEA-PME, permettant une exonération d'impôt sur le revenu (12,8 %) sur les gains capitalisés après 5 ans.
 - **Gouvernance :** Les associés participent aux décisions stratégiques d'achat et de vente via le comité opérationnel.
 
-## 5. Opportunités Territoriales : Les Zones Cibles Valora 2026
+## 5. Opportunités Territoriales : Les Zones Cibles AGR 2026
 
-La Foncière Valora concentre ses acquisitions sur des marchés secondaires dynamiques et des métropoles résilientes offrant un rendement brut supérieur à **9 %** :
+La Foncière AGR concentre ses acquisitions sur des marchés secondaires dynamiques et des métropoles résilientes offrant un rendement brut supérieur à **9 %** :
 
 | Ville | Prix Médian m² (Ancien) | Atout Majeur 2026 |
 |---|---|---|
@@ -1069,11 +1069,11 @@ La Foncière Valora concentre ses acquisitions sur des marchés secondaires dyna
 | Vichy | ~2 100 € | Marché secondaire à haut rendement, pôle universitaire |
 | Clermont-Ferrand | ~2 300 € | Bassin d'emploi industriel stable, prix attractifs |
 
-## Conclusion : L'Accompagnement de la Foncière Valora
+## Conclusion : L'Accompagnement de la Foncière AGR
 
-Investir avec la Foncière Valora en 2026, c'est choisir l'alliance entre la valorisation patrimoniale par la rénovation BBC et un alignement total des intérêts. Avec un objectif de **TRI supérieur à 10 % net**, la Foncière Valora transforme les contraintes énergétiques en leviers de performance durable.
+Investir avec la Foncière AGR en 2026, c'est choisir l'alliance entre la valorisation patrimoniale par la rénovation BBC et un alignement total des intérêts. Avec un objectif de **TRI supérieur à 10 % net**, la Foncière AGR transforme les contraintes énergétiques en leviers de performance durable.
 
-Rejoignez le cercle d'associés de la Foncière Valora pour bâtir l'immobilier résidentiel de demain.
+Rejoignez le cercle d'associés de la Foncière AGR pour bâtir l'immobilier résidentiel de demain.
 
 *Contactez notre équipe pour découvrir nos prochaines opportunités d'investissement.*
       `
@@ -1084,7 +1084,7 @@ Rejoignez le cercle d'associés de la Foncière Valora pour bâtir l'immobilier 
       slug: "transmission-patrimoine-immobilier-2026-droits-succession",
       excerpt: "Démembrement, Pacte Dutreil, SCI à l'IS... Découvrez les leviers d'optimisation incontournables pour sécuriser la transmission de votre foncière et réduire drastiquement les droits de succession en 2026.",
       category: "Fiscalité",
-      author: "La Foncière Valora",
+      author: "La Foncière AGR",
       date: "17 Mars 2026",
       readTime: "8 min",
       image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800&q=80",
@@ -1133,7 +1133,7 @@ Optimiser sa succession en 2026 ne signifie pas seulement réduire l'impôt ; c'
       slug: "reforme-fiscale-2026-taxe-holding-20-pourcent",
       excerpt: "L'article 3 de la Loi de Finances 2026 instaure une taxe de 20 % sur les actifs non opérationnels des holdings patrimoniales. Analyse des critères, mécanismes et stratégies pour protéger votre structure.",
       category: "Fiscalité",
-      author: "La Foncière Valora",
+      author: "La Foncière AGR",
       date: "17 Mars 2026",
       readTime: "10 min",
       image: "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80",
@@ -1228,7 +1228,7 @@ La réglementation se durcit : dès 2025, les logements classés G sont interdit
 ## Stratégies gagnantes pour 2026
 
 ### Investir dans la valeur ajoutée
-Le modèle "value-add" consiste à acquérir des actifs décotés nécessitant une rénovation, pour les valoriser après travaux. **La Foncière Valora** applique cette stratégie avec succès :
+Le modèle "value-add" consiste à acquérir des actifs décotés nécessitant une rénovation, pour les valoriser après travaux. **La Foncière AGR** applique cette stratégie avec succès :
 - Achat d'immeubles anciens en centre-ville
 - Réhabilitation complète avec passage DPE F/G → B/C
 - Mise en location à des rendements optimisés (6-8%)
@@ -1263,7 +1263,7 @@ Pour les investisseurs, le message est clair : **2026 est une année charnière*
       slug: "fonciere-immobiliere-vehicule-investissement",
       excerpt: "Guide complet sur les foncières immobilières, leur fonctionnement, leurs avantages fiscaux et comment elles créent de la valeur pour leurs associés.",
       category: "Investissement",
-      author: "La Foncière Valora",
+      author: "La Foncière AGR",
       date: "15 Février 2026",
       readTime: "10 min",
       image: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1200&q=80",
@@ -1332,7 +1332,7 @@ Selon la structure juridique choisie, les foncières bénéficient de régimes f
 ### 5. Alignement des intérêts
 Dans une foncière patrimoniale bien structurée, les gérants sont eux-mêmes associés significatifs. Ce **skin in the game** garantit l'alignement total des intérêts entre dirigeants et investisseurs.
 
-## Notre modèle : La Foncière Valora
+## Notre modèle : La Foncière AGR
 
 ### Une stratégie différenciante
 Nous nous distinguons par notre approche **value-add** :
@@ -1411,7 +1411,7 @@ Contrairement aux structures à frais de gestion élevés (2-3% des actifs), le 
       slug: "rehabilitation-bbc-passoires-thermiques",
       excerpt: "Guide pratique de la réhabilitation Bâtiment Basse Consommation : techniques, coûts, rentabilité et impact ESG.",
       category: "Rénovation",
-      author: "La Foncière Valora",
+      author: "La Foncière AGR",
       date: "5 Février 2026",
       readTime: "9 min",
       image: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1200&q=80",
@@ -1460,7 +1460,7 @@ Avant toute acquisition, nous réalisons :
       slug: "pea-pme-immobilier-fiscalite",
       excerpt: "Comment investir dans l'immobilier via un PEA-PME et bénéficier d'une fiscalité ultra-avantageuse tout en diversifiant son patrimoine.",
       category: "Fiscalité",
-      author: "La Foncière Valora",
+      author: "La Foncière AGR",
       date: "1 Février 2026",
       readTime: "6 min",
       image: "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=1200&q=80",
@@ -1622,7 +1622,7 @@ Le PEA-PME est une **enveloppe fiscale** créée en 2014 pour orienter l'épargn
             Intéressé par notre approche ?
           </h3>
           <p className="text-white/70 mb-6">
-            Découvrez comment devenir associé de La Foncière Valora.
+            Découvrez comment devenir associé de La Foncière AGR.
           </p>
           <Link to={createPageUrl("Contact")}>
             <Button className="bg-[#C9A961] hover:bg-[#B8994F] text-[#1A3A52] font-semibold">

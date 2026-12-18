@@ -74,7 +74,7 @@ export default function AdminMemoire() {
             <Brain className="h-6 w-6 text-[#1A3A52]" />
           </div>
           <div>
-            <h2 className="text-white font-bold text-lg">Mémoire de Valora AI</h2>
+            <h2 className="text-white font-bold text-lg">Mémoire de AGR AI</h2>
             <p className="text-white/50 text-sm mt-0.5">
               {activeCount} note{activeCount !== 1 ? 's' : ''} active{activeCount !== 1 ? 's' : ''} injectée{activeCount !== 1 ? 's' : ''} dans le contexte de l'IA
             </p>
@@ -92,7 +92,7 @@ export default function AdminMemoire() {
       <div className="bg-amber-50 border border-amber-200 rounded-xl px-4 py-3 flex items-start gap-3">
         <Brain className="h-4 w-4 text-amber-600 mt-0.5 flex-shrink-0" />
         <p className="text-amber-800 text-sm leading-relaxed">
-          Les notes <strong>actives</strong> sont automatiquement injectées dans chaque conversation avec Valora AI. L'IA les connaîtra comme si vous les lui aviez communiqués directement. Désactivez une note pour l'exclure temporairement.
+          Les notes <strong>actives</strong> sont automatiquement injectées dans chaque conversation avec AGR AI. L'IA les connaîtra comme si vous les lui aviez communiqués directement. Désactivez une note pour l'exclure temporairement.
         </p>
       </div>
 
@@ -188,7 +188,7 @@ export default function AdminMemoire() {
         <div className="bg-white rounded-2xl border border-dashed border-slate-300 p-12 text-center">
           <Brain className="h-10 w-10 text-slate-200 mx-auto mb-3" />
           <p className="text-slate-400 font-medium">Aucune note de mémoire</p>
-          <p className="text-slate-300 text-sm mt-1">Ajoutez du contexte pour enrichir les connaissances de Valora AI</p>
+          <p className="text-slate-300 text-sm mt-1">Ajoutez du contexte pour enrichir les connaissances de AGR AI</p>
         </div>
       ) : (
         <div className="grid gap-3">

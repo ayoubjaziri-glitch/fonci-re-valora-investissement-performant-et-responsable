@@ -25,7 +25,7 @@ Deno.serve(async (req) => {
     if (diffDays < 0) {
       await base44.asServiceRole.integrations.Core.SendEmail({
         to: tache.responsable_email,
-        from_name: 'La Foncière Valora — Tâches',
+        from_name: 'La Foncière AGR — Tâches',
         subject: `⚠️ Tâche en retard (${Math.abs(diffDays)}j) : ${tache.titre}`,
         body: buildOverdueEmail(tache, Math.abs(diffDays))
       });
@@ -36,7 +36,7 @@ Deno.serve(async (req) => {
     if (diffDays === 2) {
       await base44.asServiceRole.integrations.Core.SendEmail({
         to: tache.responsable_email,
-        from_name: 'La Foncière Valora — Tâches',
+        from_name: 'La Foncière AGR — Tâches',
         subject: `🔔 Rappel — Échéance dans 2 jours : ${tache.titre}`,
         body: buildReminderEmail(tache, 2)
       });
@@ -47,7 +47,7 @@ Deno.serve(async (req) => {
     if (diffDays === 1) {
       await base44.asServiceRole.integrations.Core.SendEmail({
         to: tache.responsable_email,
-        from_name: 'La Foncière Valora — Tâches',
+        from_name: 'La Foncière AGR — Tâches',
         subject: `🔔 Rappel — Échéance demain : ${tache.titre}`,
         body: buildReminderEmail(tache, 1)
       });
@@ -64,7 +64,7 @@ function buildOverdueEmail(tache, joursRetard) {
   return `
     <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; background: #f8fafc; padding: 20px; border-radius: 12px;">
       <div style="background: #1A3A52; padding: 24px; border-radius: 8px 8px 0 0; text-align: center;">
-        <h1 style="color: #C9A961; margin: 0; font-size: 22px;">La Foncière Valora</h1>
+        <h1 style="color: #C9A961; margin: 0; font-size: 22px;">La Foncière AGR</h1>
         <p style="color: #ffffff99; margin: 8px 0 0; font-size: 14px;">Alerte de retard</p>
       </div>
       <div style="background: white; padding: 28px; border-radius: 0 0 8px 8px; border: 1px solid #e2e8f0;">
@@ -84,7 +84,7 @@ function buildOverdueEmail(tache, joursRetard) {
         </table>
         <p style="color: #64748b; font-size: 14px;">Merci de mettre à jour le statut dès que possible.</p>
       </div>
-      <p style="text-align: center; color: #94a3b8; font-size: 12px; margin-top: 16px;">La Foncière Valora — Notification automatique</p>
+      <p style="text-align: center; color: #94a3b8; font-size: 12px; margin-top: 16px;">La Foncière AGR — Notification automatique</p>
     </div>
   `;
 }
@@ -95,7 +95,7 @@ function buildReminderEmail(tache, joursRestants) {
   return `
     <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; background: #f8fafc; padding: 20px; border-radius: 12px;">
       <div style="background: #1A3A52; padding: 24px; border-radius: 8px 8px 0 0; text-align: center;">
-        <h1 style="color: #C9A961; margin: 0; font-size: 22px;">La Foncière Valora</h1>
+        <h1 style="color: #C9A961; margin: 0; font-size: 22px;">La Foncière AGR</h1>
         <p style="color: #ffffff99; margin: 8px 0 0; font-size: 14px;">Rappel d'échéance</p>
       </div>
       <div style="background: white; padding: 28px; border-radius: 0 0 8px 8px; border: 1px solid #e2e8f0;">
@@ -115,7 +115,7 @@ function buildReminderEmail(tache, joursRestants) {
           <tr><td style="padding: 8px 0; color: #64748b; font-size: 14px;">Échéance</td><td style="padding: 8px 0; font-weight: 600; color: #d97706;">${echeance}</td></tr>
         </table>
       </div>
-      <p style="text-align: center; color: #94a3b8; font-size: 12px; margin-top: 16px;">La Foncière Valora — Notification automatique</p>
+      <p style="text-align: center; color: #94a3b8; font-size: 12px; margin-top: 16px;">La Foncière AGR — Notification automatique</p>
     </div>
   `;
 }

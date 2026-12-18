@@ -69,7 +69,7 @@ function AdminLogin({ onLogin }) {
               <Shield className="h-8 w-8 text-[#C9A961]" />
             </div>
             <h1 className="text-2xl font-serif text-[#1A3A52] mb-1">Back-Office Admin</h1>
-            <p className="text-slate-500 text-sm">Foncière Valora — Accès restreint</p>
+            <p className="text-slate-500 text-sm">Foncière AGR — Accès restreint</p>
           </div>
           <form onSubmit={handleSubmit} className="space-y-5">
             <div>
@@ -660,7 +660,7 @@ export default function AdminBackOffice() {
         <div className="p-5 border-b border-white/10">
           <div className="flex items-center gap-3">
             <img
-              src="https://base44.app/api/apps/699460f1b03f6285dc8513a7/files/mp/public/699460f1b03f6285dc8513a7/eb47cc5e5_cropped.jpg"
+              src="https://base44.app/api/apps/699460f1b03f6285dc8513a7/files/mp/public/699460f1b03f6285dc8513a7/8647744d4af7423da975d02e9e71b8bf_logo-fonciere-agr.png"
               alt="Logo" className="mx-10 h-16 w-auto" />
             
             

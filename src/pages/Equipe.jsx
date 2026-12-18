@@ -339,7 +339,7 @@ export default function Equipe() {
                 <div className="w-12 h-12 bg-[#1A3A52] rounded-xl flex items-center justify-center mx-auto mb-3">
                   <TrendingUp className="h-6 w-6 text-[#C9A961]" />
                 </div>
-                <h4 className="text-[#1A3A52] font-bold mb-2">{get('equipe_filiale3_nom', 'Foncière Valora')}</h4>
+                <h4 className="text-[#1A3A52] font-bold mb-2">{get('equipe_filiale3_nom', 'Foncière AGR')}</h4>
                 <p className="text-[#1A3A52]/80 text-sm">{get('equipe_filiale3_desc', 'Objet de cette présentation')}</p>
               </motion.div>
             </div>
@@ -374,7 +374,7 @@ export default function Equipe() {
             <h2 className="text-slate-900 mb-4 text-3xl font-serif md:text-4xl">{get('equipe_trajectoire_titre', 'Trajectoire de développement')}
 
             </h2>
-            <p className="text-slate-600">{get('equipe_trajectoire_description', 'La Foncière Valora — 5 ans de croissance')}</p>
+            <p className="text-slate-600">{get('equipe_trajectoire_description', 'La Foncière AGR — 5 ans de croissance')}</p>
           </motion.div>
 
           <div className="relative">

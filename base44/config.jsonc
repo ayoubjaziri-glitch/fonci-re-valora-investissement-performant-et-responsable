@@ -1,5 +1,5 @@
 {
-  "name": "Fonci\u00e8re Valora - Investissement performant et responsable",
+  "name": "Foncière AGR - Investissement performant et responsable",
   "site": {
     "installCommand": "npm install",
     "buildCommand": "npm run build",

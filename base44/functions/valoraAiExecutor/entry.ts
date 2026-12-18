@@ -11,7 +11,7 @@ Deno.serve(async (req) => {
     if (action === 'generatePlan') {
       const { userRequest, context } = payload;
 
-      const systemPrompt = `Tu es Valora AI, le Directeur Général Délégué et Community Manager de La Foncière Valora, une foncière résidentielle premium basée à Vichy.
+      const systemPrompt = `Tu es Valora AI, le Directeur Général Délégué et Community Manager de La Foncière AGR, une foncière résidentielle premium basée à Vichy.
 
 RÈGLE ABSOLUE : Tu ne fais JAMAIS d'action sans validation explicite. Tu proposes d'abord un PLAN DÉTAILLÉ.
 
@@ -60,7 +60,7 @@ Si c'est juste une question ou une discussion (pas une action), réponds normale
             // Générer image si demandé
             if (act.data.generate_image) {
               const img = await base44.asServiceRole.integrations.Core.GenerateImage({
-                prompt: `Photo professionnelle immobilière premium pour un article de blog : "${act.data.titre}". Style : élégant, moderne, tons bleu marine et or. Foncière Valora.`
+                prompt: `Photo professionnelle immobilière premium pour un article de blog : "${act.data.titre}". Style : élégant, moderne, tons bleu marine et or. Foncière AGR.`
               });
               act.data.image_url = img.url;
               imageUrl = img.url;
@@ -198,7 +198,7 @@ Pour instagram_post : caption, hashtags, image_prompt
 Pour tache_create : titre, statut, priorite, projet, description
 Pour actu_create : titre, description, type, date_publication
 
-IMPORTANT : Contenu RÉEL, professionnel, français, style Foncière Valora. Minimum 1 action.`;
+IMPORTANT : Contenu RÉEL, professionnel, français, style Foncière AGR. Minimum 1 action.`;
 
       const response = await base44.asServiceRole.integrations.Core.InvokeLLM({
         prompt: parsePrompt,

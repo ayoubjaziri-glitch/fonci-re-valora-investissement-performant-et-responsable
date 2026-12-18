@@ -78,7 +78,7 @@ export function genererRapportPDF({
     fc(C.navyDark); doc.rect(0, 286, W, 11, 'F');
     fc(C.gold); doc.rect(0, 284.5, W, 1.5, 'F');
     font('normal', 7); tc(C.gray400);
-    doc.text('LA FONCIÈRE VALORA — Document strictement confidentiel', MARGIN, 291.5);
+    doc.text('LA FONCIÈRE AGR — Document strictement confidentiel', MARGIN, 291.5);
     doc.text(`Page ${current} / ${total}`, W - MARGIN, 291.5, { align: 'right' });
   }
 
@@ -86,7 +86,7 @@ export function genererRapportPDF({
     fc(C.navyDark); doc.rect(0, 0, W, 14, 'F');
     fc(C.gold); doc.rect(0, 13, W, 1.5, 'F');
     font('bold', 7.5); tc(C.gold);
-    doc.text('LA FONCIÈRE VALORA', MARGIN, 9);
+    doc.text('LA FONCIÈRE AGR', MARGIN, 9);
     font('normal', 7); tc(C.gray400);
     doc.text(`Rapport Associés — ${dateStr}`, W - MARGIN, 9, { align: 'right' });
     y = 20;
@@ -157,7 +157,7 @@ export function genererRapportPDF({
   // Logo texte
   y = 65;
   font('bold', 10); tc(C.gold);
-  doc.text('LA FONCIÈRE VALORA', W / 2, y, { align: 'center' });
+  doc.text('LA FONCIÈRE AGR', W / 2, y, { align: 'center' });
 
   y += 6;
   fc(C.gold); doc.rect(W / 2 - 30, y, 60, 0.5, 'F');
@@ -180,7 +180,7 @@ export function genererRapportPDF({
   font('normal', 8); tc(C.gold);
   doc.text('PRÉPARÉ EXCLUSIVEMENT POUR', W / 2, y + 8, { align: 'center' });
   font('bold', 14); tc(C.white);
-  doc.text(s(associeName, 'Associé Valora'), W / 2, y + 19, { align: 'center' });
+  doc.text(s(associeName, 'Associé AGR'), W / 2, y + 19, { align: 'center' });
 
   // KPIs couverture (4 blocs)
   y += 34;
@@ -209,7 +209,7 @@ export function genererRapportPDF({
   y += 7;
   font('italic', 6.5); tc(C.gray600);
   doc.text(
-    'Document strictement confidentiel. Réservé aux associés de la Foncière Valora. Ne pas diffuser.',
+    'Document strictement confidentiel. Réservé aux associés de la Foncière AGR. Ne pas diffuser.',
     W / 2, y, { align: 'center' }
   );
 
@@ -573,6 +573,6 @@ export function genererRapportPDF({
   }
 
   // Sauvegarde
-  const filename = `Rapport_Valora_${s(associeName, 'Associe').replace(/\s+/g, '_')}_${new Date().toISOString().slice(0, 10)}.pdf`;
+  const filename = `Rapport_AGR_${s(associeName, 'Associe').replace(/\s+/g, '_')}_${new Date().toISOString().slice(0, 10)}.pdf`;
   doc.save(filename);
 }

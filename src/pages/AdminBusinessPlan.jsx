@@ -538,7 +538,7 @@ export default function AdminBusinessPlan() {
       <div className="bg-gradient-to-r from-[#0F2537] to-[#1A3A52] px-6 py-5">
         <div className="flex items-center justify-between mb-4">
           <div>
-            <h1 className="text-xl font-serif text-white mb-0.5">Business Plan — Foncière Valora</h1>
+            <h1 className="text-xl font-serif text-white mb-0.5">Business Plan — Foncière AGR</h1>
             <p className="text-white/40 text-xs">Simulation dynamique · {params.prets.length} prêts · {params.acquisitions.length} acquisitions · {N} années</p>
           </div>
           <button onClick={() => setParams(DEFAULT_PARAMS)}

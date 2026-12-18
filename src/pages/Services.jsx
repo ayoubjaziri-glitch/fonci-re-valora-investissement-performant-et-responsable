@@ -192,7 +192,7 @@ export default function Services() {
                 <Shield className="h-8 w-8 text-[#1E3A5F]" />
               </div>
               <h3 className="text-xl font-semibold text-white mb-3 text-center">{get('missions_avantage1_titre', 'Gestion intégrée')}</h3>
-              <p className="text-white/70">{get('missions_avantage1_description', "La Foncière Valora assure le pilotage global des opérations immobilières : sélection, structuration, suivi et valorisation dans une logique patrimoniale de long terme.")}</p>
+              <p className="text-white/70">{get('missions_avantage1_description', "La Foncière AGR assure le pilotage global des opérations immobilières : sélection, structuration, suivi et valorisation dans une logique patrimoniale de long terme.")}</p>
             </motion.div>
 
             <motion.div
@@ -230,7 +230,7 @@ export default function Services() {
             viewport={{ once: true }}
             className="mt-12 text-center">
 
-            <p className="text-xl text-white/90 italic font-serif">{get('missions_conclusion_titre', 'Aux côtés de La Foncière Valora')}</p>
+            <p className="text-xl text-white/90 italic font-serif">{get('missions_conclusion_titre', 'Aux côtés de La Foncière AGR')}</p>
             <p className="text-white/70 mt-4 max-w-3xl mx-auto">
               {get('missions_conclusion_description', 'Découvrez une approche immobilière fondée sur un pilotage professionnel, une vision durable et un cadre de collaboration défini au cas par cas.')}
             </p>

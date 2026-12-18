@@ -11,7 +11,7 @@ const CATEGORIES = ["Marché", "Investissement", "Fiscalité", "Rénovation", "G
 
 const EMPTY = {
   titre: '', slug: '', extrait: '', contenu: '', categorie: 'Investissement',
-  auteur: 'La Foncière Valora', image_url: '', temps_lecture: '5 min',
+  auteur: 'La Foncière AGR', image_url: '', temps_lecture: '5 min',
   date_publication: new Date().toISOString().split('T')[0], publie: true
 };
 

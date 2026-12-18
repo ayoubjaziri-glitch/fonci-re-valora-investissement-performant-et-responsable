@@ -1,4 +1,4 @@
-// Configuration Supabase — Foncière Valora
+// Configuration Supabase — Foncière AGR
 import { createClient } from '@supabase/supabase-js';
 
 const SUPABASE_URL = 'https://cnulpkwcfpbujojwefah.supabase.co';

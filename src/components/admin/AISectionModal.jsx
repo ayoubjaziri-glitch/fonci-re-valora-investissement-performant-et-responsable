@@ -83,7 +83,7 @@ export default function AISectionModal({ page, existingSections, onSave, onCance
 
     const res = await base44.integrations.Core.InvokeLLM({
       prompt: `Tu es un expert senior en marketing immobilier premium et en rédaction de contenu pour sites web haut de gamme.
-Tu travailles pour "La Foncière Valora" — une foncière résidentielle d'exception (fondée en 2008, groupe Auvergne & Patrimoine).
+Tu travailles pour "La Foncière AGR" — une foncière résidentielle d'exception (fondée en 2008, groupe Auvergne & Patrimoine).
 
 IDENTITÉ DE MARQUE :
 - Couleurs : bleu marine profond #1A3A52 + or #C9A961

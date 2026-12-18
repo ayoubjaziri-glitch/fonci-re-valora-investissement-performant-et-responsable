@@ -31,7 +31,7 @@
     },
     "auteur": {
       "type": "string",
-      "default": "La Fonci\u00e8re Valora"
+      "default": "Fonci\u00e8re AGR"
     },
     "image_url": {
       "type": "string",

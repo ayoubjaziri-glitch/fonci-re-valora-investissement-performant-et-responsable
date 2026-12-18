@@ -184,7 +184,7 @@ export default function Partenaires() {
                 {get('ecosysteme_groupe_titre', 'Groupe Auvergne et Patrimoine')}
               </h2>
               <p className="text-white/70 leading-relaxed mb-6">
-                {get('ecosysteme_groupe_para1', "La Foncière Valora s'appuie sur les expertises et le réseau du Groupe Auvergne et Patrimoine, fondé en 2008. Ce groupe spécialisé dans le conseil en gestion de patrimoine et en investissement immobilier constitue le socle sur lequel la foncière développe ses opérations.")}
+                {get('ecosysteme_groupe_para1', "La Foncière AGR s'appuie sur les expertises et le réseau du Groupe Auvergne et Patrimoine, fondé en 2008. Ce groupe spécialisé dans le conseil en gestion de patrimoine et en investissement immobilier constitue le socle sur lequel la foncière développe ses opérations.")}
               </p>
               <p className="text-white/70 leading-relaxed mb-8">
                 {get('ecosysteme_groupe_para2', "Cette appartenance à un groupe structuré apporte à la foncière un accès privilégié à un réseau d'investisseurs, à des opportunités de sourcing off-market, et à une expertise patrimoniale et financière reconnue.")}
@@ -217,7 +217,7 @@ export default function Partenaires() {
                   }
                   <div>
                     <p className="text-white font-semibold">{get('ecosysteme_citation_auteur', 'Ayoub Jaziri')}</p>
-                    <p className="text-white/50 text-sm">{get('ecosysteme_citation_role', 'Fondateur, La Foncière Valora')}</p>
+                    <p className="text-white/50 text-sm">{get('ecosysteme_citation_role', 'Fondateur, La Foncière AGR')}</p>
                   </div>
                 </div>
               </div>
@@ -290,7 +290,7 @@ export default function Partenaires() {
               {get('ecosysteme_cta_titre', 'Rejoindre notre écosystème')}
             </h2>
             <p className="text-slate-800 mb-8 max-w-2xl mx-auto">
-              {get('ecosysteme_cta_description', "Vous êtes un professionnel de l'immobilier, un architecte, une entreprise du bâtiment ou un investisseur patrimonial ? Découvrez comment collaborer avec La Foncière Valora.")}
+              {get('ecosysteme_cta_description', "Vous êtes un professionnel de l'immobilier, un architecte, une entreprise du bâtiment ou un investisseur patrimonial ? Découvrez comment collaborer avec La Foncière AGR.")}
             </p>
             <Link to={createPageUrl("Contact")}>
               <Button className="bg-slate-900 hover:bg-[#2A4A6F] text-white px-8 py-4 text-base font-semibold rounded-md gap-2">

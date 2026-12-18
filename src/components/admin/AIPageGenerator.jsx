@@ -9,14 +9,14 @@ import {
 } from 'lucide-react';
 
 const BRAND_CONTEXT = `
-LA FONCIÈRE VALORA — Contexte de marque :
+LA FONCIÈRE AGR — Contexte de marque :
 - Foncière résidentielle premium fondée en 2008 (groupe Auvergne & Patrimoine)
 - Fondateurs : Ayoub Jaziri (vision opérationnelle) et Sofhian Naili (gouvernance juridique & stratégie)
 - Couleurs : bleu marine #1A3A52 + or #C9A961
 - Ton : élégant, institutionnel, rassurant, expert — jamais marketing vulgaire
 - Positionnement : création de valeur patrimoniale durable, 0€ frais d'entrée, TRI >10% net, PEA-PME, réhabilitation BBC DPE A/B
 - Cibles : investisseurs qualifiés (ticket min. 10 000€), chefs d'entreprise, professions libérales
-- Stack technique : React + Tailwind CSS, charte Valora (bg-[#1A3A52], text-[#C9A961], font-serif pour titres)
+- Stack technique : React + Tailwind CSS, charte AGR (bg-[#1A3A52], text-[#C9A961], font-serif pour titres)
 - Pages existantes : Accueil, Stratégie & Performance, Nos Missions, Notre Histoire (équipe), Écosystème, Durabilité, Nos Biens, Contact, Blog, Espace Associés
 `;
 
@@ -46,7 +46,7 @@ export default function AIPageGenerator({ onClose }) {
     const res = await base44.integrations.Core.InvokeLLM({
       prompt: `${BRAND_CONTEXT}
 
-MISSION : Génère le code complet d'une nouvelle page React pour le site de La Foncière Valora.
+MISSION : Génère le code complet d'une nouvelle page React pour le site de La Foncière AGR.
 
 NOUVELLE PAGE À CRÉER :
 - Nom : "${pageName}"
@@ -59,7 +59,7 @@ EXIGENCES TECHNIQUES :
 3. Utilise { Link } from 'react-router-dom' et { createPageUrl } from '../utils' pour la navigation
 4. Utilise { Button } from "@/components/ui/button"
 5. Utilise { ArrowRight, ... } from 'lucide-react' (seulement les icônes qui existent dans lucide-react v0.475)
-6. Respecte la charte graphique Valora : bg-[#1A3A52] pour headers, text-[#C9A961] pour accents, font-serif pour les grands titres
+6. Respecte la charte graphique AGR : bg-[#1A3A52] pour headers, text-[#C9A961] pour accents, font-serif pour les grands titres
 7. Structure complète avec : hero section (py-24 bg-slate-900), plusieurs sections intermédiaires, CTA final (bg-[#C9A961])
 8. Animations motion : initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}
 9. Responsive design (mobile first), grilles md:grid-cols-X
@@ -156,7 +156,7 @@ Retourne UNIQUEMENT le code JSX complet du composant, sans explication, sans mar
                     <p className="text-sm font-semibold text-[#1A3A52] mb-1">Comment ça fonctionne</p>
                     <ul className="text-xs text-slate-600 space-y-1.5">
                       <li>• L'IA génère le <strong>code JSX complet</strong> d'une nouvelle page React</li>
-                      <li>• La page respecte la <strong>charte graphique Valora</strong> (couleurs, typo, animations)</li>
+                      <li>• La page respecte la <strong>charte graphique AGR</strong> (couleurs, typo, animations)</li>
                       <li>• Vous copiez le code et le collez dans un nouveau fichier <code className="bg-slate-100 px-1 rounded">pages/NomPage.jsx</code></li>
                       <li>• Puis vous ajoutez la route dans <code className="bg-slate-100 px-1 rounded">App.jsx</code> et le lien dans le menu</li>
                     </ul>
@@ -180,7 +180,7 @@ Retourne UNIQUEMENT le code JSX complet du composant, sans explication, sans mar
               <div className="flex items-center justify-between">
                 <div>
                   <h4 className="font-semibold text-[#1A3A52]">Code généré — {pageName}</h4>
-                  <p className="text-sm text-slate-500">{generatedCode.length} caractères • Page React complète avec charte Valora</p>
+                  <p className="text-sm text-slate-500">{generatedCode.length} caractères • Page React complète avec charte AGR</p>
                 </div>
                 <div className="flex gap-2">
                   <Button onClick={copyCode} variant="outline" className="border-[#C9A961] text-[#1A3A52] hover:bg-[#C9A961]/10 text-sm">

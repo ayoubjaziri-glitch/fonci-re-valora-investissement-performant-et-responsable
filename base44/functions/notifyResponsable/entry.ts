@@ -23,7 +23,7 @@ Deno.serve(async (req) => {
     body = `
       <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; background: #f8fafc; padding: 20px; border-radius: 12px;">
         <div style="background: #1A3A52; padding: 24px; border-radius: 8px 8px 0 0; text-align: center;">
-          <h1 style="color: #C9A961; margin: 0; font-size: 22px;">La Foncière Valora</h1>
+          <h1 style="color: #C9A961; margin: 0; font-size: 22px;">La Foncière AGR</h1>
           <p style="color: #ffffff99; margin: 8px 0 0; font-size: 14px;">Gestion des tâches</p>
         </div>
         <div style="background: white; padding: 28px; border-radius: 0 0 8px 8px; border: 1px solid #e2e8f0;">
@@ -40,7 +40,7 @@ Deno.serve(async (req) => {
           </table>
           <p style="color: #64748b; font-size: 14px; margin: 0;">Connectez-vous au back-office pour voir les détails et mettre à jour votre avancement.</p>
         </div>
-        <p style="text-align: center; color: #94a3b8; font-size: 12px; margin-top: 16px;">La Foncière Valora — Notification automatique</p>
+        <p style="text-align: center; color: #94a3b8; font-size: 12px; margin-top: 16px;">La Foncière AGR — Notification automatique</p>
       </div>
     `;
   } else if (type === 'overdue') {
@@ -49,7 +49,7 @@ Deno.serve(async (req) => {
     body = `
       <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; background: #f8fafc; padding: 20px; border-radius: 12px;">
         <div style="background: #1A3A52; padding: 24px; border-radius: 8px 8px 0 0; text-align: center;">
-          <h1 style="color: #C9A961; margin: 0; font-size: 22px;">La Foncière Valora</h1>
+          <h1 style="color: #C9A961; margin: 0; font-size: 22px;">La Foncière AGR</h1>
           <p style="color: #ffffff99; margin: 8px 0 0; font-size: 14px;">Alerte de retard</p>
         </div>
         <div style="background: white; padding: 28px; border-radius: 0 0 8px 8px; border: 1px solid #e2e8f0;">
@@ -70,7 +70,7 @@ Deno.serve(async (req) => {
           </table>
           <p style="color: #64748b; font-size: 14px;">Merci de mettre à jour le statut de cette tâche dès que possible.</p>
         </div>
-        <p style="text-align: center; color: #94a3b8; font-size: 12px; margin-top: 16px;">La Foncière Valora — Notification automatique</p>
+        <p style="text-align: center; color: #94a3b8; font-size: 12px; margin-top: 16px;">La Foncière AGR — Notification automatique</p>
       </div>
     `;
   } else if (type === 'completed') {
@@ -78,7 +78,7 @@ Deno.serve(async (req) => {
     body = `
       <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; background: #f8fafc; padding: 20px; border-radius: 12px;">
         <div style="background: #1A3A52; padding: 24px; border-radius: 8px 8px 0 0; text-align: center;">
-          <h1 style="color: #C9A961; margin: 0; font-size: 22px;">La Foncière Valora</h1>
+          <h1 style="color: #C9A961; margin: 0; font-size: 22px;">La Foncière AGR</h1>
           <p style="color: #ffffff99; margin: 8px 0 0; font-size: 14px;">Félicitations !</p>
         </div>
         <div style="background: white; padding: 28px; border-radius: 0 0 8px 8px; border: 1px solid #e2e8f0;">
@@ -95,7 +95,7 @@ Deno.serve(async (req) => {
           </table>
           <p style="color: #64748b; font-size: 14px;">Bravo pour votre travail ! 🎉</p>
         </div>
-        <p style="text-align: center; color: #94a3b8; font-size: 12px; margin-top: 16px;">La Foncière Valora — Notification automatique</p>
+        <p style="text-align: center; color: #94a3b8; font-size: 12px; margin-top: 16px;">La Foncière AGR — Notification automatique</p>
       </div>
     `;
   } else if (type === 'reminder') {
@@ -104,7 +104,7 @@ Deno.serve(async (req) => {
     body = `
       <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; background: #f8fafc; padding: 20px; border-radius: 12px;">
         <div style="background: #1A3A52; padding: 24px; border-radius: 8px 8px 0 0; text-align: center;">
-          <h1 style="color: #C9A961; margin: 0; font-size: 22px;">La Foncière Valora</h1>
+          <h1 style="color: #C9A961; margin: 0; font-size: 22px;">La Foncière AGR</h1>
           <p style="color: #ffffff99; margin: 8px 0 0; font-size: 14px;">Rappel d'échéance</p>
         </div>
         <div style="background: white; padding: 28px; border-radius: 0 0 8px 8px; border: 1px solid #e2e8f0;">
@@ -124,7 +124,7 @@ Deno.serve(async (req) => {
             <tr><td style="padding: 8px 0; color: #64748b; font-size: 14px;">Échéance</td><td style="padding: 8px 0; font-weight: 600; color: #d97706;">${echeance}</td></tr>
           </table>
         </div>
-        <p style="text-align: center; color: #94a3b8; font-size: 12px; margin-top: 16px;">La Foncière Valora — Notification automatique</p>
+        <p style="text-align: center; color: #94a3b8; font-size: 12px; margin-top: 16px;">La Foncière AGR — Notification automatique</p>
       </div>
     `;
   } else {
@@ -135,7 +135,7 @@ Deno.serve(async (req) => {
     to: tache.responsable_email,
     subject,
     body,
-    from_name: 'La Foncière Valora — Tâches'
+    from_name: 'La Foncière AGR — Tâches'
   });
 
   return Response.json({ success: true, to: tache.responsable_email, type });

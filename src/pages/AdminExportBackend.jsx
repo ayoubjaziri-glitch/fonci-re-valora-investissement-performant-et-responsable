@@ -286,7 +286,7 @@ export default function NavigationTracker() {
 }
 `;
 
-const ENV_FILE = `# .env.local — Foncière Valora (Sans Base44)
+const ENV_FILE = `# .env.local — Foncière AGR (Sans Base44)
 # Copier ce fichier en .env.local, remplir les valeurs, ne jamais committer
 
 # Supabase (obligatoire)
@@ -301,7 +301,7 @@ RESEND_API_KEY=re_xxxxxxxxxxxxxxxxxxxx
 `;
 
 const SQL_SCHEMA = `-- ============================================================
--- FONCIÈRE VALORA — Schéma Supabase PostgreSQL
+-- FONCIÈRE AGR — Schéma Supabase PostgreSQL
 -- Exécuter dans : Supabase Dashboard > SQL Editor
 -- ============================================================
 
@@ -360,7 +360,7 @@ create table if not exists articles_blog (
   id uuid primary key default gen_random_uuid(),
   created_at timestamptz default now(), updated_at timestamptz default now(),
   titre text not null, slug text unique, extrait text, contenu text,
-  categorie text default 'Investissement', auteur text default 'La Foncière Valora',
+  categorie text default 'Investissement', auteur text default 'La Foncière AGR',
   image_url text, temps_lecture text, date_publication date, publie boolean default true
 );
 
@@ -506,7 +506,7 @@ async function sendEmail(to: string, subject: string, html: string) {
   await fetch('https://api.resend.com/emails', {
     method: 'POST',
     headers: { 'Authorization': \`Bearer \${RESEND_KEY}\`, 'Content-Type': 'application/json' },
-    body: JSON.stringify({ from: 'Foncière Valora <noreply@votre-domaine.fr>', to, subject, html })
+    body: JSON.stringify({ from: 'Foncière AGR <noreply@votre-domaine.fr>', to, subject, html })
   });
 }
 
@@ -524,12 +524,12 @@ Deno.serve(async (_req) => {
     if (diff < 0) {
       const j = Math.abs(diff);
       await sendEmail(t.responsable_email, \`⚠️ Tâche en retard (\${j}j) : \${t.titre}\`,
-        \`<div style="font-family:Arial;max-width:600px;margin:0 auto"><div style="background:#1A3A52;padding:20px;text-align:center"><h2 style="color:#C9A961;margin:0">La Foncière Valora</h2></div><div style="background:white;padding:24px;border:1px solid #e2e8f0"><p style="color:#dc2626;font-weight:bold">⚠️ Tâche en retard de \${j} jour\${j>1?'s':''}</p><p><strong>\${t.titre}</strong></p><p>Projet : \${t.projet ?? 'Sans projet'} | Priorité : \${emoji} \${t.priorite} | Statut : \${t.statut}</p><p>Échéance prévue : <strong style="color:#dc2626">\${echStr}</strong></p><p>Avancement : \${t.avancement ?? 0}%</p></div></div>\`
+        \`<div style="font-family:Arial;max-width:600px;margin:0 auto"><div style="background:#1A3A52;padding:20px;text-align:center"><h2 style="color:#C9A961;margin:0">La Foncière AGR</h2></div><div style="background:white;padding:24px;border:1px solid #e2e8f0"><p style="color:#dc2626;font-weight:bold">⚠️ Tâche en retard de \${j} jour\${j>1?'s':''}</p><p><strong>\${t.titre}</strong></p><p>Projet : \${t.projet ?? 'Sans projet'} | Priorité : \${emoji} \${t.priorite} | Statut : \${t.statut}</p><p>Échéance prévue : <strong style="color:#dc2626">\${echStr}</strong></p><p>Avancement : \${t.avancement ?? 0}%</p></div></div>\`
       );
       overdueCount++;
     } else if (diff === 2 || diff === 1) {
       await sendEmail(t.responsable_email, \`🔔 Rappel échéance \${diff===1?'demain':'dans 2 jours'} : \${t.titre}\`,
-        \`<div style="font-family:Arial;max-width:600px;margin:0 auto"><div style="background:#1A3A52;padding:20px;text-align:center"><h2 style="color:#C9A961;margin:0">La Foncière Valora</h2></div><div style="background:white;padding:24px;border:1px solid #e2e8f0"><p style="color:#d97706;font-weight:bold">🔔 Échéance \${diff===1?'demain':'dans 2 jours'}</p><p><strong>\${t.titre}</strong></p><p>Projet : \${t.projet ?? 'Sans projet'} | Priorité : \${emoji} \${t.priorite}</p><p>Échéance : <strong style="color:#d97706">\${echStr}</strong></p></div></div>\`
+        \`<div style="font-family:Arial;max-width:600px;margin:0 auto"><div style="background:#1A3A52;padding:20px;text-align:center"><h2 style="color:#C9A961;margin:0">La Foncière AGR</h2></div><div style="background:white;padding:24px;border:1px solid #e2e8f0"><p style="color:#d97706;font-weight:bold">🔔 Échéance \${diff===1?'demain':'dans 2 jours'}</p><p><strong>\${t.titre}</strong></p><p>Projet : \${t.projet ?? 'Sans projet'} | Priorité : \${emoji} \${t.priorite}</p><p>Échéance : <strong style="color:#d97706">\${echStr}</strong></p></div></div>\`
       );
       reminderCount++;
     }
@@ -555,7 +555,7 @@ Deno.serve(async (req) => {
 
   const emoji = { Urgente:'🔴', Haute:'🟠', Moyenne:'🟡', Basse:'⚪' }[t.priorite] ?? '';
   const ech = t.date_echeance ? new Date(t.date_echeance).toLocaleDateString('fr-FR') : 'Non définie';
-  const header = \`<div style="background:#1A3A52;padding:20px;text-align:center"><h2 style="color:#C9A961;margin:0">La Foncière Valora</h2></div>\`;
+  const header = \`<div style="background:#1A3A52;padding:20px;text-align:center"><h2 style="color:#C9A961;margin:0">La Foncière AGR</h2></div>\`;
 
   const templates: Record<string,{subject:string,html:string}> = {
     assigned: {
@@ -578,7 +578,7 @@ Deno.serve(async (req) => {
   await fetch('https://api.resend.com/emails', {
     method: 'POST',
     headers: { 'Authorization': \`Bearer \${RESEND_KEY}\`, 'Content-Type': 'application/json' },
-    body: JSON.stringify({ from: 'Foncière Valora <noreply@votre-domaine.fr>', to: t.responsable_email, ...tpl })
+    body: JSON.stringify({ from: 'Foncière AGR <noreply@votre-domaine.fr>', to: t.responsable_email, ...tpl })
   });
 
   return Response.json({ success: true, to: t.responsable_email, type });
@@ -602,7 +602,7 @@ export default defineConfig({
 })
 `;
 
-const README = `# 🚀 Foncière Valora — Migration vers infrastructure indépendante
+const README = `# 🚀 Foncière AGR — Migration vers infrastructure indépendante
 
 ## Stack cible
 - **Frontend** : React + Vite (inchangé)

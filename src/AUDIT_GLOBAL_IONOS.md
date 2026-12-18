@@ -1,4 +1,4 @@
-# 🔍 AUDIT GLOBAL MIGRATION IONOS — La Foncière Valora
+# 🔍 AUDIT GLOBAL MIGRATION IONOS — La Foncière AGR
 
 **Date:** 2026-05-08  
 **Analyse:** Identification des dépendances Base44, blocages potentiels et plan de migration
@@ -447,4 +447,4 @@ TOTAL RESTANT: 158-216 heures (optionnel)
 
 **Audit par:** Base44 AI Agent  
 **Date:** 2026-05-08  
-**Confidentiel:** La Foncière Valora
+**Confidentiel:** La Foncière AGR

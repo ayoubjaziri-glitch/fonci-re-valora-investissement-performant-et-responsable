@@ -743,7 +743,7 @@ export default function ValoraAI() {
               <Sparkles className="h-4 w-4 text-white" />
             </div>
             <div>
-              <p className="text-white font-bold text-sm">Valora AI</p>
+              <p className="text-white font-bold text-sm">AGR AI</p>
               <p className="text-white/40 text-xs">Validation avant action</p>
             </div>
           </div>
@@ -816,7 +816,7 @@ export default function ValoraAI() {
               <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-[#C9A961] to-[#8B6F1E] flex items-center justify-center mb-4 shadow-lg">
                 <Sparkles className="h-8 w-8 text-white" />
               </div>
-              <h3 className="text-xl font-bold text-[#1A3A52] mb-2">Valora AI</h3>
+              <h3 className="text-xl font-bold text-[#1A3A52] mb-2">AGR AI</h3>
               <p className="text-slate-500 text-sm max-w-md mb-1">Je propose un <strong>plan complet</strong> avant d'agir.</p>
               <p className="text-slate-400 text-xs max-w-md mb-2">Tu valides, puis j'exécute tout. Un bouton <strong>Revert</strong> est toujours disponible.</p>
               <div className="flex items-center gap-4 text-xs text-slate-300 mb-8">

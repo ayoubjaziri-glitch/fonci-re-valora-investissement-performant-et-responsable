@@ -64,7 +64,7 @@ export default function Home() {
   const services = [
   {
     title: get('home_service1_titre', "Souscription au capital"),
-    description: get('home_service1_desc', "La Foncière Valora fonctionne selon un modèle associant des opérateurs aux projets immobiliers développés par la société. Ces partenaires, en lien avec leur compétence métier, interviennent dans la structuration, la réalisation ou le suivi des opérations."),
+    description: get('home_service1_desc', "La Foncière AGR fonctionne selon un modèle associant des opérateurs aux projets immobiliers développés par la société. Ces partenaires, en lien avec leur compétence métier, interviennent dans la structuration, la réalisation ou le suivi des opérations."),
     imageKey: "service_souscription",
     icon: Key
   },
@@ -106,7 +106,7 @@ export default function Home() {
     role: get('home_temoignage1_role', "Chef d'entreprise — Associé depuis 2024")
   },
   {
-    text: get('home_temoignage2_texte', "J'ai cherché pendant longtemps un véhicule d'investissement immobilier sans les contraintes de la gestion directe. La Foncière Valora correspond exactement à ce que je cherchais."),
+    text: get('home_temoignage2_texte', "J'ai cherché pendant longtemps un véhicule d'investissement immobilier sans les contraintes de la gestion directe. La Foncière AGR correspond exactement à ce que je cherchais."),
     author: get('home_temoignage2_auteur', "Isabelle R."),
     role: get('home_temoignage2_role', "Médecin libéral — Associée depuis 2025")
   },
@@ -149,7 +149,7 @@ export default function Home() {
             </h1>
             
             <p className="text-xl text-white/80 mb-10 max-w-2xl leading-relaxed">
-              {get('home_hero_description', "Depuis 2008, le Groupe Auvergne et Patrimoine développe un savoir faire dans l'acquisition et la valorisation d'actifs résidentiels. La Foncière Valora s'inscrit dans cette continuité en offrant un cadre structuré d'association autour d'une vision patrimoniale de long terme.")}
+              {get('home_hero_description', "Depuis 2008, le Groupe Auvergne et Patrimoine développe un savoir faire dans l'acquisition et la valorisation d'actifs résidentiels. La Foncière AGR s'inscrit dans cette continuité en offrant un cadre structuré d'association autour d'une vision patrimoniale de long terme.")}
             </p>
 
             <div className="flex flex-wrap gap-4">
@@ -200,7 +200,7 @@ export default function Home() {
                 {get('home_quisommes_titre', "Une foncière indépendante au service d'une vision patrimoniale exigeante")}
               </h2>
               <p className="text-slate-600 leading-relaxed mb-6">
-                {get('home_quisommes_description1', "La Foncière Valora développe et valorise des actifs résidentiels durables à travers une stratégie d'acquisition sélective, de réhabilitation énergétique BBC et de gestion active.")}
+                {get('home_quisommes_description1', "La Foncière AGR développe et valorise des actifs résidentiels durables à travers une stratégie d'acquisition sélective, de réhabilitation énergétique BBC et de gestion active.")}
               </p>
               <p className="text-slate-600 leading-relaxed mb-8">
                 {get('home_quisommes_description2', "Un modèle conçu pour offrir aux investisseurs une exposition structurée à l'immobilier, avec effet de levier maîtrisé, gouvernance alignée et gestion intégralement déléguée.")}
@@ -610,7 +610,7 @@ export default function Home() {
               {get('home_temoignages_titre', 'Ce que nos associés disent de nous')}
             </h2>
             <p className="text-slate-600 max-w-2xl mx-auto">
-              {get('home_temoignages_description', 'Des investisseurs engagés qui partagent leur expérience avec La Foncière Valora.')}
+              {get('home_temoignages_description', 'Des investisseurs engagés qui partagent leur expérience avec La Foncière AGR.')}
             </p>
           </motion.div>
           <div className="grid md:grid-cols-3 gap-8">

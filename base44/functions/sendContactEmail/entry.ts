@@ -16,7 +16,7 @@ Deno.serve(async (req) => {
       <table width="600" cellpadding="0" cellspacing="0" style="background:#ffffff;border-radius:12px;overflow:hidden;box-shadow:0 4px 20px rgba(0,0,0,0.08);">
         <tr>
           <td style="background:#1A3A52;padding:32px 40px;text-align:center;">
-            <h1 style="color:#C9A961;font-size:22px;margin:0;font-weight:bold;letter-spacing:1px;">LA FONCIÈRE VALORA</h1>
+            <h1 style="color:#C9A961;font-size:22px;margin:0;font-weight:bold;letter-spacing:1px;">LA FONCIÈRE AGR</h1>
             <p style="color:rgba(255,255,255,0.6);font-size:13px;margin:8px 0 0;">Nouvelle demande de contact reçue</p>
           </td>
         </tr>
@@ -54,7 +54,7 @@ Deno.serve(async (req) => {
         </tr>
         <tr>
           <td style="padding:28px 40px;text-align:center;">
-            <a href="mailto:${email}?subject=Re: ${type_demande} - La Foncière Valora" style="background:#C9A961;color:#1A3A52;font-weight:bold;font-size:14px;padding:14px 32px;border-radius:8px;text-decoration:none;display:inline-block;">
+            <a href="mailto:${email}?subject=Re: ${type_demande} - La Foncière AGR" style="background:#C9A961;color:#1A3A52;font-weight:bold;font-size:14px;padding:14px 32px;border-radius:8px;text-decoration:none;display:inline-block;">
               ↩ Répondre à ${prenom}
             </a>
           </td>
@@ -62,7 +62,7 @@ Deno.serve(async (req) => {
         <tr>
           <td style="background:#f4f4f4;padding:20px 40px;text-align:center;border-top:1px solid #e0e0e0;">
             <p style="color:#aaa;font-size:12px;margin:0;">Reçu le ${dateStr} via lafoncierepatrimoniale.com</p>
-            <p style="color:#aaa;font-size:11px;margin:6px 0 0;">16 Rue de la Laure, 03200 Vichy — La Foncière Valora</p>
+            <p style="color:#aaa;font-size:11px;margin:6px 0 0;">16 Rue de la Laure, 03200 Vichy — La Foncière AGR</p>
           </td>
         </tr>
       </table>
@@ -84,9 +84,9 @@ Deno.serve(async (req) => {
           'Content-Type': 'application/json'
         },
         body: JSON.stringify({
-          from: 'La Foncière Valora <onboarding@resend.dev>',
+          from: 'La Foncière AGR <onboarding@resend.dev>',
           to,
-          subject: `📩 Nouvelle demande - ${type_demande} | La Foncière Valora`,
+          subject: `📩 Nouvelle demande - ${type_demande} | La Foncière AGR`,
           html: emailBody
         })
       });

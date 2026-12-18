@@ -2,7 +2,7 @@ import React from 'react';
 import { CheckCircle2, Quote, ArrowRight } from 'lucide-react';
 
 /**
- * Aperçu fidèle à la charte graphique Valora pour une section
+ * Aperçu fidèle à la charte graphique AGR pour une section
  */
 export default function SectionPreview({ section }) {
   const { titre, sous_titre, contenu, type_section, image_url } = section;
